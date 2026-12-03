@@ -40,7 +40,13 @@ if ! command -v python3 >/dev/null 2>&1; then
     exit 0
 fi
 
-python3 tools/stamp_updated.py >/dev/null 2>&1 || {
+# A new CV also gets a new dated download name (see stamp_updated.py --cv).
+cvflag=""
+if printf '%s\n' "$staged" | grep -qx 'SV_CV\.pdf'; then
+    cvflag="--cv"
+fi
+
+python3 tools/stamp_updated.py $cvflag >/dev/null 2>&1 || {
     echo "pre-commit: stamp_updated.py failed, committing without a restamp" >&2
     exit 0
 }
