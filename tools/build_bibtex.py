@@ -219,6 +219,11 @@ def rekey(bib, key):
 AUTHOR_NAMES = {
     "Marathe, Madhav V.": "Marathe, Madhav",
     "Marathe, Madhav V": "Marathe, Madhav",
+    "Lewis, Bryan Leroy": "Lewis, Bryan",
+    "Lewis, Bryan L.": "Lewis, Bryan",
+    "Lewis, Bryan L": "Lewis, Bryan",
+    "Meyers, Lauren A.": "Meyers, Lauren Ancel",
+    "Meyers, Lauren": "Meyers, Lauren Ancel",
 }
 
 

@@ -173,7 +173,7 @@ def letters(s):
 # workflow). Listing the canonical name among the variants is unnecessary but harmless.
 NAME_ALIASES = {
     "Christopher L. Barrett": ["Chris L Barrett", "Chris Barrett"],
-    "Bryan Lewis": ["Bryan R. Lewis"],
+    "Bryan Lewis": ["Bryan R. Lewis", "Bryan Leroy Lewis", "Bryan L. Lewis"],
     "Jiangzhuo Chen": ["J. D.Z. Chen"],
     "Henning Mortveit": ["Henning S. Mortveit"],
     "Clifton McKee": ["Clif D. McKee"],
@@ -192,6 +192,7 @@ NAME_ALIASES = {
     "Graham Gibson": ["Graham Casey Gibson"],
     # same ORCID; OpenAlex's main profile is the all-caps "MADHAV V. MARATHE"
     "Madhav Marathe": ["Madhav V. Marathe"],
+    "Lauren Ancel Meyers": ["Lauren W. Ancel"],  # same ORCID
 }
 _ALIAS_LOOKUP = {}
 for _canon, _variants in NAME_ALIASES.items():

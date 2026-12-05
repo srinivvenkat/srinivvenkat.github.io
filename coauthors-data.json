@@ -12,8 +12,8 @@
    "span": 9,
    "firstYear": 2017,
    "lastYear": 2026,
-   "x": -243.59,
-   "y": -59.97,
+   "x": -209.47,
+   "y": -123.6,
    "r": 46.0,
    "keys": [
     "book-chapters|1",
@@ -93,18 +93,18 @@
    ]
   },
   {
-   "id": "bryan-leroy-lewis",
-   "name": "Bryan Leroy Lewis",
+   "id": "bryan-lewis",
+   "name": "Bryan Lewis",
    "short": "Lewis",
-   "papers": 59,
+   "papers": 64,
    "inst": "University of Virginia",
    "color": "#de7003",
    "span": 9,
    "firstYear": 2017,
    "lastYear": 2026,
-   "x": 204.81,
-   "y": -135.06,
-   "r": 42.58,
+   "x": 65.59,
+   "y": -44.28,
+   "r": 43.77,
    "keys": [
     "book-chapters|1",
     "book-chapters|2",
@@ -125,6 +125,7 @@
     "conference-papers|34",
     "conference-papers|36",
     "conference-papers|37",
+    "conference-papers|40",
     "conference-papers|9",
     "journal-articles|10",
     "journal-articles|11",
@@ -156,10 +157,14 @@
     "journal-articles|41",
     "journal-articles|42",
     "journal-articles|43",
+    "journal-articles|7",
     "journal-articles|8",
     "tech-reports|12",
     "tech-reports|13",
+    "tech-reports|14",
     "tech-reports|15",
+    "tech-reports|16",
+    "tech-reports|17",
     "tech-reports|18",
     "tech-reports|4",
     "tech-reports|5",
@@ -177,8 +182,8 @@
    "span": 9,
    "firstYear": 2017,
    "lastYear": 2026,
-   "x": 127.15,
-   "y": -222.21,
+   "x": 177.65,
+   "y": -14.99,
    "r": 37.82,
    "keys": [
     "book-chapters|1",
@@ -234,8 +239,8 @@
    "span": 6,
    "firstYear": 2020,
    "lastYear": 2026,
-   "x": -229.01,
-   "y": -222.04,
+   "x": -85.32,
+   "y": -139.56,
    "r": 36.92,
    "keys": [
     "book-chapters|1",
@@ -288,8 +293,8 @@
    "span": 8,
    "firstYear": 2016,
    "lastYear": 2024,
-   "x": 224.36,
-   "y": -43.78,
+   "x": 35.29,
+   "y": 49.22,
    "r": 32.52,
    "keys": [
     "book-chapters|2",
@@ -329,8 +334,8 @@
    "span": 8,
    "firstYear": 2017,
    "lastYear": 2025,
-   "x": -8.62,
-   "y": 154.59,
+   "x": -215.93,
+   "y": 158.54,
    "r": 32.14,
    "keys": [
     "book-chapters|1",
@@ -369,8 +374,8 @@
    "span": 6,
    "firstYear": 2020,
    "lastYear": 2026,
-   "x": -136.6,
-   "y": 161.44,
+   "x": -305.04,
+   "y": 125.92,
    "r": 31.34,
    "keys": [
     "book-chapters|1",
@@ -407,8 +412,8 @@
    "span": 4,
    "firstYear": 2020,
    "lastYear": 2024,
-   "x": 261.63,
-   "y": 101.84,
+   "x": 42.48,
+   "y": 195.82,
    "r": 29.15,
    "keys": [
     "conference-papers|19",
@@ -440,8 +445,8 @@
    "span": 4,
    "firstYear": 2020,
    "lastYear": 2024,
-   "x": -30.35,
-   "y": -250.94,
+   "x": -10.24,
+   "y": -192.87,
    "r": 28.67,
    "keys": [
     "book-chapters|2",
@@ -472,8 +477,8 @@
    "span": 4,
    "firstYear": 2020,
    "lastYear": 2024,
-   "x": 241.17,
-   "y": 34.63,
+   "x": -307.04,
+   "y": 6.73,
    "r": 28.67,
    "keys": [
     "conference-papers|19",
@@ -504,8 +509,8 @@
    "span": 3,
    "firstYear": 2021,
    "lastYear": 2024,
-   "x": 7.2,
-   "y": -196.92,
+   "x": -294.76,
+   "y": -176.28,
    "r": 28.17,
    "keys": [
     "conference-papers|21",
@@ -535,8 +540,8 @@
    "span": 6,
    "firstYear": 2020,
    "lastYear": 2026,
-   "x": -158.84,
-   "y": -160.58,
+   "x": -383.04,
+   "y": -88.57,
    "r": 28.17,
    "keys": [
     "conference-papers|16",
@@ -566,8 +571,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": -252.69,
-   "y": 283.56,
+   "x": 230.87,
+   "y": 163.78,
    "r": 27.66,
    "keys": [
     "journal-articles|18",
@@ -596,8 +601,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": -372.13,
-   "y": 198.94,
+   "x": 360.27,
+   "y": 122.84,
    "r": 27.66,
    "keys": [
     "journal-articles|18",
@@ -626,8 +631,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": -124.48,
-   "y": 309.55,
+   "x": 611.9,
+   "y": 112.96,
    "r": 27.66,
    "keys": [
     "journal-articles|18",
@@ -656,8 +661,8 @@
    "span": 10,
    "firstYear": 2016,
    "lastYear": 2026,
-   "x": -231.62,
-   "y": 26.89,
+   "x": -167.57,
+   "y": 99.98,
    "r": 27.12,
    "keys": [
     "conference-papers|11",
@@ -685,8 +690,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": -186.85,
-   "y": 231.28,
+   "x": 310.18,
+   "y": 173.63,
    "r": 27.12,
    "keys": [
     "journal-articles|18",
@@ -714,8 +719,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": -356.26,
-   "y": 266.03,
+   "x": 307.87,
+   "y": 75.25,
    "r": 27.12,
    "keys": [
     "journal-articles|18",
@@ -743,8 +748,8 @@
    "span": 5,
    "firstYear": 2020,
    "lastYear": 2025,
-   "x": -114.06,
-   "y": -52.99,
+   "x": 49.38,
+   "y": 123.44,
    "r": 27.12,
    "keys": [
     "conference-papers|18",
@@ -772,8 +777,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": 335.52,
-   "y": 52.27,
+   "x": -167.23,
+   "y": 265.6,
    "r": 26.55,
    "keys": [
     "journal-articles|18",
@@ -800,8 +805,8 @@
    "span": 4,
    "firstYear": 2020,
    "lastYear": 2024,
-   "x": -132.76,
-   "y": 49.06,
+   "x": -252.95,
+   "y": -45.31,
    "r": 26.55,
    "keys": [
     "conference-papers|16",
@@ -828,8 +833,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": -64.54,
-   "y": 258.39,
+   "x": 564.94,
+   "y": 166.79,
    "r": 26.55,
    "keys": [
     "journal-articles|18",
@@ -856,8 +861,8 @@
    "span": 4,
    "firstYear": 2020,
    "lastYear": 2024,
-   "x": -290.68,
-   "y": 80.84,
+   "x": -185.21,
+   "y": -24.8,
    "r": 26.55,
    "keys": [
     "conference-papers|16",
@@ -884,8 +889,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": 69.03,
-   "y": 315.71,
+   "x": 433.77,
+   "y": 70.94,
    "r": 26.55,
    "keys": [
     "journal-articles|17",
@@ -912,8 +917,8 @@
    "span": 7,
    "firstYear": 2017,
    "lastYear": 2024,
-   "x": 89.23,
-   "y": 106.95,
+   "x": -27.55,
+   "y": 157.72,
    "r": 25.96,
    "keys": [
     "conference-papers|11",
@@ -939,8 +944,8 @@
    "span": 4,
    "firstYear": 2020,
    "lastYear": 2024,
-   "x": -28.32,
-   "y": 92.3,
+   "x": -367.58,
+   "y": 64.81,
    "r": 25.96,
    "keys": [
     "conference-papers|16",
@@ -966,8 +971,8 @@
    "span": 6,
    "firstYear": 2017,
    "lastYear": 2023,
-   "x": 14.44,
-   "y": -109.42,
+   "x": -235.62,
+   "y": 26.79,
    "r": 25.96,
    "keys": [
     "conference-papers|11",
@@ -993,8 +998,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 186.38,
-   "y": 190.32,
+   "x": 435.61,
+   "y": -48.97,
    "r": 25.33,
    "keys": [
     "journal-articles|22",
@@ -1019,8 +1024,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": 290.46,
-   "y": 272.53,
+   "x": 555.53,
+   "y": -90.46,
    "r": 24.67,
    "keys": [
     "journal-articles|18",
@@ -1044,8 +1049,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": -345.16,
-   "y": -117.64,
+   "x": 23.38,
+   "y": -134.79,
    "r": 24.67,
    "keys": [
     "conference-papers|27",
@@ -1069,8 +1074,8 @@
    "span": 3,
    "firstYear": 2021,
    "lastYear": 2024,
-   "x": 84.02,
-   "y": -161.22,
+   "x": 100.67,
+   "y": -120.29,
    "r": 24.67,
    "keys": [
     "conference-papers|23",
@@ -1094,8 +1099,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": 273.64,
-   "y": 164.99,
+   "x": 515.55,
+   "y": -140.76,
    "r": 24.67,
    "keys": [
     "journal-articles|18",
@@ -1119,8 +1124,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": 380.49,
-   "y": 253.17,
+   "x": 514.4,
+   "y": -40.88,
    "r": 24.67,
    "keys": [
     "journal-articles|18",
@@ -1144,8 +1149,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": 90.24,
-   "y": 257.63,
+   "x": 486.94,
+   "y": 175.02,
    "r": 24.67,
    "keys": [
     "journal-articles|18",
@@ -1169,8 +1174,8 @@
    "span": 3,
    "firstYear": 2021,
    "lastYear": 2024,
-   "x": -283.77,
-   "y": 225.62,
+   "x": 238.07,
+   "y": 103.61,
    "r": 23.95,
    "keys": [
     "journal-articles|18",
@@ -1193,8 +1198,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": -591.41,
-   "y": 186.05,
+   "x": 239.38,
+   "y": 227.72,
    "r": 23.95,
    "keys": [
     "journal-articles|22",
@@ -1217,8 +1222,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": 194.51,
-   "y": 251.06,
+   "x": 440.52,
+   "y": -134.49,
    "r": 23.95,
    "keys": [
     "journal-articles|18",
@@ -1241,8 +1246,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": 352.03,
-   "y": 197.67,
+   "x": 387.53,
+   "y": -94.42,
    "r": 23.95,
    "keys": [
     "journal-articles|18",
@@ -1265,8 +1270,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": -541.85,
-   "y": 137.55,
+   "x": 219.42,
+   "y": 288.87,
    "r": 23.95,
    "keys": [
     "journal-articles|22",
@@ -1289,8 +1294,8 @@
    "span": 2,
    "firstYear": 2020,
    "lastYear": 2022,
-   "x": -185.73,
-   "y": -291.98,
+   "x": 70.11,
+   "y": -228.78,
    "r": 23.17,
    "keys": [
     "book-chapters|3",
@@ -1312,8 +1317,8 @@
    "span": 4,
    "firstYear": 2010,
    "lastYear": 2014,
-   "x": -585.86,
-   "y": -77.01,
+   "x": -548.45,
+   "y": -37.32,
    "r": 23.17,
    "keys": [
     "conference-papers|1",
@@ -1335,8 +1340,8 @@
    "span": 3,
    "firstYear": 2023,
    "lastYear": 2026,
-   "x": -58.11,
-   "y": -153.85,
+   "x": -72.88,
+   "y": -25.25,
    "r": 23.17,
    "keys": [
     "conference-papers|34",
@@ -1358,8 +1363,8 @@
    "span": 3,
    "firstYear": 2015,
    "lastYear": 2018,
-   "x": -729.88,
-   "y": -86.46,
+   "x": -503.57,
+   "y": 107.73,
    "r": 23.17,
    "keys": [
     "conference-papers|12",
@@ -1381,8 +1386,8 @@
    "span": 3,
    "firstYear": 2021,
    "lastYear": 2024,
-   "x": 64.72,
-   "y": 203.34,
+   "x": 435.58,
+   "y": 131.9,
    "r": 23.17,
    "keys": [
     "journal-articles|18",
@@ -1404,8 +1409,8 @@
    "span": 3,
    "firstYear": 2023,
    "lastYear": 2026,
-   "x": -27.57,
-   "y": 314.91,
+   "x": 554.62,
+   "y": 70.69,
    "r": 23.17,
    "keys": [
     "journal-articles|30",
@@ -1427,8 +1432,8 @@
    "span": 5,
    "firstYear": 2020,
    "lastYear": 2025,
-   "x": -80.87,
-   "y": -7.28,
+   "x": -89.17,
+   "y": 116.28,
    "r": 23.17,
    "keys": [
     "conference-papers|31",
@@ -1450,8 +1455,8 @@
    "span": 4,
    "firstYear": 2020,
    "lastYear": 2024,
-   "x": -373.3,
-   "y": -43.29,
+   "x": -388.3,
+   "y": 7.2,
    "r": 22.31,
    "keys": [
     "conference-papers|16",
@@ -1472,8 +1477,8 @@
    "span": 4,
    "firstYear": 2020,
    "lastYear": 2024,
-   "x": -195.25,
-   "y": 94.5,
+   "x": -167.5,
+   "y": 46.34,
    "r": 22.31,
    "keys": [
     "conference-papers|16",
@@ -1494,8 +1499,8 @@
    "span": 4,
    "firstYear": 2017,
    "lastYear": 2021,
-   "x": 300.81,
-   "y": -84.49,
+   "x": 160.6,
+   "y": 142.98,
    "r": 21.33,
    "keys": [
     "conference-papers|10",
@@ -1515,8 +1520,8 @@
    "span": 1,
    "firstYear": 2024,
    "lastYear": 2025,
-   "x": -252.94,
-   "y": -139.35,
+   "x": -133.62,
+   "y": 150.75,
    "r": 21.33,
    "keys": [
     "conference-papers|31",
@@ -1536,8 +1541,8 @@
    "span": 5,
    "firstYear": 2021,
    "lastYear": 2026,
-   "x": -323.4,
-   "y": 5.6,
+   "x": -217.09,
+   "y": -204.24,
    "r": 21.33,
    "keys": [
     "book-chapters|1",
@@ -1557,8 +1562,8 @@
    "span": 2,
    "firstYear": 2024,
    "lastYear": 2026,
-   "x": 267.59,
-   "y": 220.24,
+   "x": 483.56,
+   "y": -91.04,
    "r": 21.33,
    "keys": [
     "journal-articles|32",
@@ -1578,8 +1583,8 @@
    "span": 9,
    "firstYear": 2017,
    "lastYear": 2026,
-   "x": 313.49,
-   "y": -8.92,
+   "x": -154.41,
+   "y": 207.49,
    "r": 21.33,
    "keys": [
     "conference-papers|39",
@@ -1599,8 +1604,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 651.17,
-   "y": -47.33,
+   "x": -582.86,
+   "y": -148.85,
    "r": 21.33,
    "keys": [
     "journal-articles|24",
@@ -1620,8 +1625,8 @@
    "span": 2,
    "firstYear": 2021,
    "lastYear": 2023,
-   "x": -497.41,
-   "y": -85.75,
+   "x": -480.05,
+   "y": -46.88,
    "r": 21.33,
    "keys": [
     "conference-papers|20",
@@ -1641,8 +1646,8 @@
    "span": 3,
    "firstYear": 2018,
    "lastYear": 2021,
-   "x": -249.45,
-   "y": 139.7,
+   "x": 214.57,
+   "y": 52.45,
    "r": 20.17,
    "keys": [
     "conference-papers|19",
@@ -1661,8 +1666,8 @@
    "span": 2,
    "firstYear": 2022,
    "lastYear": 2024,
-   "x": 355.25,
-   "y": 143.54,
+   "x": 468.2,
+   "y": -0.04,
    "r": 20.17,
    "keys": [
     "journal-articles|24",
@@ -1681,8 +1686,8 @@
    "span": 1,
    "firstYear": 2024,
    "lastYear": 2025,
-   "x": 134.44,
-   "y": -74.66,
+   "x": -12.89,
+   "y": -95.34,
    "r": 20.17,
    "keys": [
     "conference-papers|31",
@@ -1701,8 +1706,8 @@
    "span": 3,
    "firstYear": 2020,
    "lastYear": 2023,
-   "x": -42.01,
-   "y": 41.38,
+   "x": 104.6,
+   "y": 83.93,
    "r": 20.17,
    "keys": [
     "journal-articles|22",
@@ -1721,8 +1726,8 @@
    "span": 1,
    "firstYear": 2022,
    "lastYear": 2023,
-   "x": -490.38,
-   "y": 180.33,
+   "x": 283.05,
+   "y": 269.1,
    "r": 20.17,
    "keys": [
     "journal-articles|22",
@@ -1741,8 +1746,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 627.65,
-   "y": -95.82,
+   "x": -552.32,
+   "y": -104.15,
    "r": 20.17,
    "keys": [
     "journal-articles|24",
@@ -1761,8 +1766,8 @@
    "span": 2,
    "firstYear": 2021,
    "lastYear": 2023,
-   "x": -600.41,
-   "y": -22.88,
+   "x": -565.07,
+   "y": 19.32,
    "r": 20.17,
    "keys": [
     "conference-papers|30",
@@ -1781,8 +1786,8 @@
    "span": 3,
    "firstYear": 2015,
    "lastYear": 2018,
-   "x": -753.11,
-   "y": -137.73,
+   "x": -571.34,
+   "y": 105.55,
    "r": 20.17,
    "keys": [
     "conference-papers|6",
@@ -1801,8 +1806,8 @@
    "span": 0,
    "firstYear": 2024,
    "lastYear": 2024,
-   "x": -430.69,
-   "y": 125.05,
+   "x": 216.13,
+   "y": -190.73,
    "r": 18.65,
    "keys": [
     "conference-papers|31",
@@ -1820,8 +1825,8 @@
    "span": 0,
    "firstYear": 2024,
    "lastYear": 2024,
-   "x": -348.49,
-   "y": 133.65,
+   "x": 270.93,
+   "y": -171.9,
    "r": 18.65,
    "keys": [
     "conference-papers|31",
@@ -1839,8 +1844,8 @@
    "span": 1,
    "firstYear": 2020,
    "lastYear": 2021,
-   "x": 78.06,
-   "y": -320.49,
+   "x": -125.03,
+   "y": -240.9,
    "r": 18.65,
    "keys": [
     "conference-papers|18",
@@ -1858,8 +1863,8 @@
    "span": 4,
    "firstYear": 2020,
    "lastYear": 2024,
-   "x": 122.7,
-   "y": 53.2,
+   "x": -30.21,
+   "y": 216.07,
    "r": 18.65,
    "keys": [
     "conference-papers|34",
@@ -1877,8 +1882,8 @@
    "span": 3,
    "firstYear": 2023,
    "lastYear": 2026,
-   "x": -90.16,
-   "y": -202.72,
+   "x": -73.02,
+   "y": -75.03,
    "r": 18.65,
    "keys": [
     "journal-articles|29",
@@ -1896,8 +1901,8 @@
    "span": 0,
    "firstYear": 2026,
    "lastYear": 2026,
-   "x": 45.82,
-   "y": 66.14,
+   "x": -296.32,
+   "y": 63.97,
    "r": 18.65,
    "keys": [
     "conference-papers|39",
@@ -1915,8 +1920,8 @@
    "span": 1,
    "firstYear": 2020,
    "lastYear": 2021,
-   "x": -61.29,
-   "y": -345.58,
+   "x": -149.36,
+   "y": -189.41,
    "r": 18.65,
    "keys": [
     "conference-papers|18",
@@ -1934,8 +1939,8 @@
    "span": 4,
    "firstYear": 2020,
    "lastYear": 2024,
-   "x": 321.69,
-   "y": -137.86,
+   "x": -87.59,
+   "y": 189.27,
    "r": 18.65,
    "keys": [
     "conference-papers|15",
@@ -1953,8 +1958,8 @@
    "span": 0,
    "firstYear": 2024,
    "lastYear": 2024,
-   "x": -379.73,
-   "y": 43.84,
+   "x": 324.43,
+   "y": -150.6,
    "r": 18.65,
    "keys": [
     "conference-papers|31",
@@ -1972,8 +1977,8 @@
    "span": 0,
    "firstYear": 2024,
    "lastYear": 2024,
-   "x": -446.61,
-   "y": 70.72,
+   "x": 220.67,
+   "y": -144.16,
    "r": 18.65,
    "keys": [
     "conference-papers|31",
@@ -1991,8 +1996,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 492.87,
-   "y": -183.6,
+   "x": -384.12,
+   "y": -246.53,
    "r": 18.65,
    "keys": [
     "journal-articles|25",
@@ -2010,8 +2015,8 @@
    "span": 1,
    "firstYear": 2020,
    "lastYear": 2021,
-   "x": -340.92,
-   "y": -217.29,
+   "x": 140.99,
+   "y": -169.9,
    "r": 18.65,
    "keys": [
     "conference-papers|18",
@@ -2029,8 +2034,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": -1.17,
-   "y": -309.65,
+   "x": -221.99,
+   "y": 224.03,
    "r": 18.65,
    "keys": [
     "book-chapters|2",
@@ -2048,8 +2053,8 @@
    "span": 3,
    "firstYear": 2020,
    "lastYear": 2023,
-   "x": 169.23,
-   "y": 9.5,
+   "x": 107.03,
+   "y": 22.86,
    "r": 18.65,
    "keys": [
     "journal-articles|18",
@@ -2067,8 +2072,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 550.6,
-   "y": -153.33,
+   "x": -448.14,
+   "y": -183.24,
    "r": 18.65,
    "keys": [
     "journal-articles|25",
@@ -2086,8 +2091,8 @@
    "span": 1,
    "firstYear": 2020,
    "lastYear": 2021,
-   "x": 229.79,
-   "y": -254.58,
+   "x": -307.62,
+   "y": -115.29,
    "r": 18.65,
    "keys": [
     "conference-papers|18",
@@ -2105,8 +2110,8 @@
    "span": 2,
    "firstYear": 2021,
    "lastYear": 2023,
-   "x": -462.88,
-   "y": -16.98,
+   "x": -450.78,
+   "y": -2.14,
    "r": 18.65,
    "keys": [
     "conference-papers|30",
@@ -2124,8 +2129,8 @@
    "span": 1,
    "firstYear": 2020,
    "lastYear": 2021,
-   "x": 46.74,
-   "y": -60.87,
+   "x": -238.87,
+   "y": 89.76,
    "r": 18.65,
    "keys": [
     "journal-articles|10",
@@ -2143,8 +2148,8 @@
    "span": 3,
    "firstYear": 2015,
    "lastYear": 2018,
-   "x": -803.52,
-   "y": -62.14,
+   "x": -537.1,
+   "y": 151.68,
    "r": 18.65,
    "keys": [
     "conference-papers|12",
@@ -2162,8 +2167,8 @@
    "span": 3,
    "firstYear": 2017,
    "lastYear": 2020,
-   "x": 568.71,
-   "y": -9.55,
+   "x": 371.83,
+   "y": -27.39,
    "r": 18.65,
    "keys": [
     "conference-papers|11",
@@ -2181,8 +2186,8 @@
    "span": 0,
    "firstYear": 2024,
    "lastYear": 2024,
-   "x": -378.9,
-   "y": 90.92,
+   "x": 274.9,
+   "y": -124.37,
    "r": 18.65,
    "keys": [
     "conference-papers|31",
@@ -2200,8 +2205,8 @@
    "span": 3,
    "firstYear": 2022,
    "lastYear": 2025,
-   "x": 25.0,
-   "y": 23.4,
+   "x": -8.59,
+   "y": -1.42,
    "r": 18.65,
    "keys": [
     "book-chapters|2",
@@ -2219,8 +2224,8 @@
    "span": 2,
    "firstYear": 2021,
    "lastYear": 2023,
-   "x": -528.04,
-   "y": -40.2,
+   "x": -510.27,
+   "y": 3.15,
    "r": 18.65,
    "keys": [
     "conference-papers|30",
@@ -2238,8 +2243,8 @@
    "span": 3,
    "firstYear": 2021,
    "lastYear": 2024,
-   "x": -530.07,
-   "y": 221.66,
+   "x": 177.8,
+   "y": 248.35,
    "r": 18.65,
    "keys": [
     "journal-articles|19",
@@ -2257,8 +2262,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": -95.32,
-   "y": -298.41,
+   "x": 74.84,
+   "y": -173.14,
    "r": 18.65,
    "keys": [
     "book-chapters|2",
@@ -2276,8 +2281,8 @@
    "span": 1,
    "firstYear": 2020,
    "lastYear": 2021,
-   "x": 125.06,
-   "y": -36.69,
+   "x": -13.22,
+   "y": 105.01,
    "r": 18.65,
    "keys": [
     "journal-articles|13",
@@ -2295,8 +2300,8 @@
    "span": 0,
    "firstYear": 2020,
    "lastYear": 2020,
-   "x": -128.22,
-   "y": -248.69,
+   "x": 6.08,
+   "y": -253.87,
    "r": 18.65,
    "keys": [
     "conference-papers|18",
@@ -2314,8 +2319,8 @@
    "span": 2,
    "firstYear": 2020,
    "lastYear": 2022,
-   "x": -75.4,
-   "y": -98.99,
+   "x": -123.52,
+   "y": -6.65,
    "r": 18.65,
    "keys": [
     "journal-articles|21",
@@ -2333,8 +2338,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 495.31,
-   "y": -87.22,
+   "x": -400.32,
+   "y": -205.13,
    "r": 15.0,
    "keys": [
     "journal-articles|25",
@@ -2351,8 +2356,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 441.89,
-   "y": -106.75,
+   "x": -344.24,
+   "y": -216.42,
    "r": 15.0,
    "keys": [
     "journal-articles|25",
@@ -2369,8 +2374,8 @@
    "span": 0,
    "firstYear": 2026,
    "lastYear": 2026,
-   "x": 103.55,
-   "y": 13.49,
+   "x": -134.54,
+   "y": -88.83,
    "r": 15.0,
    "keys": [
     "conference-papers|40",
@@ -2387,8 +2392,8 @@
    "span": 1,
    "firstYear": 2021,
    "lastYear": 2022,
-   "x": 362.77,
-   "y": -48.98,
+   "x": -99.24,
+   "y": 236.45,
    "r": 15.0,
    "keys": [
     "conference-papers|26",
@@ -2405,8 +2410,8 @@
    "span": 1,
    "firstYear": 2021,
    "lastYear": 2022,
-   "x": 171.5,
-   "y": 132.16,
+   "x": -316.85,
+   "y": -69.02,
    "r": 15.0,
    "keys": [
     "conference-papers|26",
@@ -2423,8 +2428,8 @@
    "span": 2,
    "firstYear": 2020,
    "lastYear": 2022,
-   "x": 379.29,
-   "y": -91.74,
+   "x": -285.95,
+   "y": 186.88,
    "r": 15.0,
    "keys": [
     "conference-papers|15",
@@ -2441,8 +2446,8 @@
    "span": 1,
    "firstYear": 2023,
    "lastYear": 2024,
-   "x": 15.8,
-   "y": 275.65,
+   "x": 495.86,
+   "y": 126.1,
    "r": 15.0,
    "keys": [
     "journal-articles|28",
@@ -2459,8 +2464,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 550.38,
-   "y": -108.11,
+   "x": -439.28,
+   "y": -228.92,
    "r": 15.0,
    "keys": [
     "journal-articles|25",
@@ -2477,8 +2482,8 @@
    "span": 0,
    "firstYear": 2020,
    "lastYear": 2020,
-   "x": -11.98,
-   "y": -20.61,
+   "x": -124.73,
+   "y": -45.1,
    "r": 15.0,
    "keys": [
     "conference-papers|16",
@@ -2495,8 +2500,8 @@
    "span": 0,
    "firstYear": 2017,
    "lastYear": 2017,
-   "x": 292.52,
-   "y": -180.95,
+   "x": 155.34,
+   "y": 51.39,
    "r": 15.0,
    "keys": [
     "conference-papers|10",
@@ -2513,8 +2518,8 @@
    "span": 1,
    "firstYear": 2021,
    "lastYear": 2022,
-   "x": 174.91,
-   "y": 87.81,
+   "x": 167.12,
+   "y": 94.83,
    "r": 15.0,
    "keys": [
     "conference-papers|26",
@@ -2531,8 +2536,8 @@
    "span": 2,
    "firstYear": 2017,
    "lastYear": 2019,
-   "x": 473.71,
-   "y": 48.34,
+   "x": 317.96,
+   "y": -41.31,
    "r": 15.0,
    "keys": [
     "conference-papers|11",
@@ -2549,8 +2554,8 @@
    "span": 0,
    "firstYear": 2023,
    "lastYear": 2023,
-   "x": -234.96,
-   "y": 187.89,
+   "x": 294.12,
+   "y": 124.43,
    "r": 15.0,
    "keys": [
     "journal-articles|28",
@@ -2567,8 +2572,8 @@
    "span": 0,
    "firstYear": 2026,
    "lastYear": 2026,
-   "x": -151.9,
-   "y": -104.94,
+   "x": -16.83,
+   "y": -46.93,
    "r": 15.0,
    "keys": [
     "tech-reports|14",
@@ -2585,8 +2590,8 @@
    "span": 2,
    "firstYear": 2017,
    "lastYear": 2019,
-   "x": 440.52,
-   "y": -33.43,
+   "x": 265.62,
+   "y": -54.7,
    "r": 15.0,
    "keys": [
     "conference-papers|11",
@@ -2603,8 +2608,8 @@
    "span": 2,
    "firstYear": 2017,
    "lastYear": 2019,
-   "x": 413.52,
-   "y": 34.01,
+   "x": 294.83,
+   "y": 26.98,
    "r": 15.0,
    "keys": [
     "conference-papers|11",
@@ -2621,8 +2626,8 @@
    "span": 2,
    "firstYear": 2017,
    "lastYear": 2019,
-   "x": 502.41,
-   "y": -21.8,
+   "x": 305.46,
+   "y": -79.31,
    "r": 15.0,
    "keys": [
     "conference-papers|11",
@@ -2639,8 +2644,8 @@
    "span": 1,
    "firstYear": 2021,
    "lastYear": 2022,
-   "x": 55.86,
-   "y": -273.26,
+   "x": 100.3,
+   "y": 161.96,
    "r": 15.0,
    "keys": [
     "conference-papers|26",
@@ -2657,8 +2662,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 392.46,
-   "y": -132.2,
+   "x": -357.51,
+   "y": -138.46,
    "r": 15.0,
    "keys": [
     "journal-articles|25",
@@ -2675,8 +2680,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 446.43,
-   "y": -153.15,
+   "x": -364.31,
+   "y": -177.93,
    "r": 15.0,
    "keys": [
     "journal-articles|25",
@@ -2693,8 +2698,8 @@
    "span": 1,
    "firstYear": 2023,
    "lastYear": 2024,
-   "x": -37.89,
-   "y": 209.74,
+   "x": 496.48,
+   "y": 86.27,
    "r": 15.0,
    "keys": [
     "journal-articles|28",
@@ -2711,8 +2716,8 @@
    "span": 0,
    "firstYear": 2020,
    "lastYear": 2020,
-   "x": 57.42,
-   "y": -17.45,
+   "x": -34.49,
+   "y": 67.62,
    "r": 15.0,
    "keys": [
     "conference-papers|15",
@@ -2729,8 +2734,8 @@
    "span": 2,
    "firstYear": 2017,
    "lastYear": 2019,
-   "x": 395.84,
-   "y": -4.77,
+   "x": 247.25,
+   "y": 14.42,
    "r": 15.0,
    "keys": [
     "conference-papers|11",
@@ -2747,8 +2752,8 @@
    "span": 2,
    "firstYear": 2024,
    "lastYear": 2026,
-   "x": -312.97,
-   "y": -172.49,
+   "x": -52.31,
+   "y": -241.44,
    "r": 15.0,
    "keys": [
     "journal-articles|40",
@@ -2765,8 +2770,8 @@
    "span": 0,
    "firstYear": 2026,
    "lastYear": 2026,
-   "x": 96.82,
-   "y": -118.35,
+   "x": -53.9,
+   "y": 22.67,
    "r": 15.0,
    "keys": [
     "conference-papers|39",
@@ -2783,8 +2788,8 @@
    "span": 2,
    "firstYear": 2017,
    "lastYear": 2019,
-   "x": 135.53,
-   "y": -288.36,
+   "x": 170.32,
+   "y": -118.67,
    "r": 15.0,
    "keys": [
     "conference-papers|9",
@@ -2801,8 +2806,8 @@
    "span": 3,
    "firstYear": 2021,
    "lastYear": 2024,
-   "x": 104.62,
-   "y": 160.12,
+   "x": 148.38,
+   "y": -77.7,
    "r": 15.0,
    "keys": [
     "conference-papers|23",
@@ -2819,8 +2824,8 @@
    "span": 2,
    "firstYear": 2017,
    "lastYear": 2019,
-   "x": 517.73,
-   "y": 19.61,
+   "x": 327.64,
+   "y": -3.28,
    "r": 15.0,
    "keys": [
     "conference-papers|11",
@@ -2837,8 +2842,8 @@
    "span": 1,
    "firstYear": 2023,
    "lastYear": 2024,
-   "x": -165.33,
-   "y": -5.12,
+   "x": -86.28,
+   "y": 70.79,
    "r": 15.0,
    "keys": [
     "conference-papers|34",
@@ -2855,8 +2860,8 @@
    "span": 0,
    "firstYear": 2025,
    "lastYear": 2025,
-   "x": -31.87,
-   "y": -63.25,
+   "x": -112.01,
+   "y": 31.19,
    "r": 15.0,
    "keys": [
     "conference-papers|35",
@@ -2873,8 +2878,8 @@
    "span": 1,
    "firstYear": 2021,
    "lastYear": 2022,
-   "x": 9.49,
-   "y": 236.37,
+   "x": 545.67,
+   "y": 117.89,
    "r": 15.0,
    "keys": [
     "journal-articles|19",
@@ -2891,8 +2896,8 @@
    "span": 4,
    "firstYear": 2022,
    "lastYear": 2026,
-   "x": 495.64,
-   "y": -127.97,
+   "x": -405.99,
+   "y": -155.25,
    "r": 15.0,
    "keys": [
     "journal-articles|25",
@@ -2909,8 +2914,8 @@
    "span": 2,
    "firstYear": 2017,
    "lastYear": 2019,
-   "x": 457.6,
-   "y": 6.47,
+   "x": 278.77,
+   "y": -16.67,
    "r": 15.0,
    "keys": [
     "conference-papers|11",
@@ -2927,8 +2932,8 @@
    "span": 2,
    "firstYear": 2021,
    "lastYear": 2023,
-   "x": -113.57,
-   "y": 104.16,
+   "x": -84.18,
+   "y": -204.65,
    "r": 15.0,
    "keys": [
     "journal-articles|19",
@@ -2945,8 +2950,8 @@
    "span": 0,
    "firstYear": 2018,
    "lastYear": 2018,
-   "x": -801.71,
-   "y": -105.09,
+   "x": -591.91,
+   "y": 147.38,
    "r": 15.0,
    "keys": [
     "conference-papers|12",
@@ -2963,8 +2968,8 @@
    "span": 0,
    "firstYear": 2026,
    "lastYear": 2026,
-   "x": 231.66,
-   "y": -205.06,
+   "x": -354.15,
+   "y": -35.48,
    "r": 15.0,
    "keys": [
     "conference-papers|39",
@@ -3017,7 +3022,7 @@
   },
   {
    "a": "madhav-marathe",
-   "b": "bryan-leroy-lewis",
+   "b": "bryan-lewis",
    "w": 92,
    "na": false,
    "nb": true
@@ -3037,7 +3042,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "stephen-eubank",
    "w": 72,
    "na": true,
@@ -3065,7 +3070,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "jiangzhuo-chen",
    "w": 68,
    "na": true,
@@ -3338,7 +3343,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "christopher-l-barrett",
    "w": 35,
    "na": true,
@@ -3352,7 +3357,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "anil-kumar-s-vullikanti",
    "w": 34,
    "na": true,
@@ -3450,7 +3455,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "naren-ramakrishnan",
    "w": 28,
    "na": false,
@@ -3492,7 +3497,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "farzaneh-sadat-tabataba",
    "w": 25,
    "na": false,
@@ -3520,7 +3525,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "aniruddha-adiga",
    "w": 22,
    "na": false,
@@ -3639,7 +3644,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "stefan-hoops",
    "w": 16,
    "na": false,
@@ -3737,14 +3742,14 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "lijing-wang",
    "w": 12,
    "na": false,
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "parantapa-bhattacharya",
    "w": 12,
    "na": false,
@@ -3954,7 +3959,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "zakaria-mehrab",
    "w": 9,
    "na": false,
@@ -4087,7 +4092,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "benjamin-hurt",
    "w": 7,
    "na": false,
@@ -4472,7 +4477,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "gursharn-kaur",
    "w": 5,
    "na": false,
@@ -4507,7 +4512,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "david-a-leblang",
    "w": 5,
    "na": false,
@@ -4570,14 +4575,14 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "james-t-schlitt",
    "w": 5,
    "na": false,
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "pyrros-alexander-telionis",
    "w": 5,
    "na": false,
@@ -4612,7 +4617,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "justin-crow",
    "w": 5,
    "na": false,
@@ -4717,7 +4722,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "dave-higdon",
    "w": 4,
    "na": false,
@@ -4738,7 +4743,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "arindam-fadikar",
    "w": 4,
    "na": false,
@@ -4773,7 +4778,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "andrew-scott-warren",
    "w": 4,
    "na": false,
@@ -4794,7 +4799,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "joseph-outten",
    "w": 4,
    "na": false,
@@ -4843,7 +4848,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "simon-a-levin",
    "w": 4,
    "na": false,
@@ -4864,7 +4869,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "logan-stundal",
    "w": 4,
    "na": false,
@@ -4892,7 +4897,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "mark-orr",
    "w": 4,
    "na": false,
@@ -5179,7 +5184,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "erik-rosenstrom",
    "w": 3,
    "na": false,
@@ -5242,7 +5247,7 @@
    "nb": true
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "h-vincent-poor",
    "w": 3,
    "na": false,
@@ -5648,7 +5653,7 @@
    "nb": false
   },
   {
-   "a": "bryan-leroy-lewis",
+   "a": "bryan-lewis",
    "b": "sandeep-gupta",
    "w": 2,
    "na": false,
