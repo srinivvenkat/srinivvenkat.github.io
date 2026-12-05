@@ -6,8 +6,10 @@ page reveal the full list on hover, this script emits the complete ordered autho
 names for every publication that resolves in OpenAlex, keyed by "<section-id>|<number>"
 (matching the <section id> / <li value> in the page, same scheme as abstracts.json).
 
-Names come verbatim from the OpenAlex records already cached by build_authors.py
-(tools/.openalex_cache.json) — nothing is fetched or generated here. A paper OpenAlex
+Names come from the OpenAlex records already cached by build_authors.py
+(tools/.openalex_cache.json), passed through build_authors.display_name so a
+person reads the same here as in the co-author network (confirmed aliases
+unified, ALL-CAPS names title-cased) — nothing is fetched or generated here. A paper OpenAlex
 does not index falls back to tools/paper-authors-overrides.json if it has an entry
 there; otherwise it is omitted and the page leaves its ellipsis as plain text. The
 override is only consulted when OpenAlex has nothing, so it retires itself once the
@@ -23,6 +25,8 @@ Requires: Python 3 stdlib only.
 import json, os
 from collections import OrderedDict
 
+from build_authors import display_name  # same canonical names as the network
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 CACHE = os.path.join(HERE, ".openalex_cache.json")
@@ -33,8 +37,8 @@ README = (
     "Full, ordered author list per publication, keyed by '<section-id>|<entry-number>' "
     "to match the <section id> and <li value> in publications.html. js/pub-authors.js "
     "fetches this at load time and turns each condensing ellipsis ('...') in a citation "
-    "into a hoverable button that reveals the complete list. Names are taken verbatim "
-    "from OpenAlex (via tools/.openalex_cache.json), or, for papers OpenAlex does not "
+    "into a hoverable button that reveals the complete list. Names are taken "
+    "from OpenAlex, normalized by build_authors.display_name (via tools/.openalex_cache.json), or, for papers OpenAlex does not "
     "index yet, from tools/paper-authors-overrides.json; anything in neither is omitted "
     "(its ellipsis stays plain text). Regenerate with tools/build_paper_authors.py."
 )
@@ -52,7 +56,7 @@ def main():
         for a in authorships:
             name = ((a or {}).get("author") or {}).get("display_name")
             if name:
-                names.append(name)
+                names.append(display_name(name))
         if names:
             entries[key] = names
 
