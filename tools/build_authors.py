@@ -190,6 +190,8 @@ NAME_ALIASES = {
     "Amanda Wilson": [],
     "Richard G. Posner": ["Richard A. Posner"],
     "Graham Gibson": ["Graham Casey Gibson"],
+    # same ORCID; OpenAlex's main profile is the all-caps "MADHAV V. MARATHE"
+    "Madhav Marathe": ["Madhav V. Marathe"],
 }
 _ALIAS_LOOKUP = {}
 for _canon, _variants in NAME_ALIASES.items():
@@ -206,6 +208,23 @@ def is_owner(name):
         return True
     toks = re.findall(r"[a-z]+", name.lower())
     return any(t.startswith("srini") for t in toks) and any(t.startswith("ven") for t in toks)
+
+
+def tidy_case(name):
+    """Title-case a display name that OpenAlex serves in ALL CAPS ('MADHAV V.
+    MARATHE'), leaving mixed-case names untouched."""
+    if not name or name != name.upper() or not re.search(r"[A-Z]", name):
+        return name
+    return re.sub(r"[A-Z]+", lambda m: m.group(0)[0] + m.group(0)[1:].lower(), name)
+
+
+def display_name(name):
+    """Canonical display name for any OpenAlex spelling: the owner's fixed name, a
+    confirmed alias's canonical form, else the name itself with ALL CAPS fixed.
+    Shared with build_paper_authors.py so hover lists match the network."""
+    if is_owner(name):
+        return "Srinivasan Venkatramanan"
+    return _ALIAS_LOOKUP.get(letters(name)) or tidy_case(name)
 
 
 def norm_name(n):
@@ -312,12 +331,18 @@ def build(entries, cache):
         # authors whose every paper is a consortium paper (filterable in the viz)
         a["consortium_only"] = bool(uniq) and all(p["key"] in consortium_keys for p in uniq)
         a["is_self"] = is_owner(a["name"])
-        if a["is_self"]:
-            a["name"] = "Srinivasan Venkatramanan"  # canonical display name
-        else:
-            canon = _ALIAS_LOOKUP.get(letters(a["name"]))
-            if canon:
-                a["name"] = canon
+        a["name"] = display_name(a["name"])
+
+    # Duplicate scan: one ORCID on several nodes is usually one person split across
+    # OpenAlex profiles. Not merged automatically (OpenAlex sometimes attaches one
+    # ORCID to two different people); confirm, then add to NAME_ALIASES.
+    by_orcid = {}
+    for a in merged:
+        if a["orcid"]:
+            by_orcid.setdefault(a["orcid"], []).append(a["name"])
+    for orcid, names in sorted(by_orcid.items()):
+        if len(names) > 1:
+            print("  POSSIBLE DUPLICATE (shared ORCID %s): %s" % (orcid, " | ".join(names)))
 
     ordered = sorted(merged, key=lambda a: (-a["paper_count"], a["name"].lower()))
     return ordered, unresolved, author_count, consortium_keys

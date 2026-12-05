@@ -1,7 +1,7 @@
 {
   "_readme": "Co-author roster derived from abstracts.json. For every paper with a resolvable DOI/arXiv/medRxiv id, the full author list, full names, and institutional affiliations were retrieved from OpenAlex (api.openalex.org, keyed by DOI). paper_count and first_year/last_year are computed over the resolved papers only. Duplicate OpenAlex author profiles for the same person are merged by name unless their ORCIDs conflict; the site owner's spelling variants (incl. 'Srini Venkat' and OpenAlex typos) are unified, and a curated list of human-confirmed same-person aliases is merged even across conflicting ORCIDs. Affiliation strings are normalized (known mislinks remapped, addresses/departments/HTML-entities stripped; 'Unaffiliated' -> 'Independent'). affiliations are ranked by how often they appear (primary_affiliation = most frequent); strings occasionally reflect OpenAlex mis-linkage (e.g. 'Biocom' for the Biocomplexity Institute). consortium_only flags authors whose every paper has >30 authors (large hub efforts) so they can be filtered out of a co-author view. Regenerate with tools/build_authors.py.",
   "counts": {
-    "authors": 865,
+    "authors": 864,
     "consortium_only_authors": 619,
     "papers_resolved": 100,
     "papers_total": 106,
@@ -1191,7 +1191,7 @@
       "is_self": true
     },
     {
-      "name": "MADHAV V. MARATHE",
+      "name": "Madhav Marathe",
       "orcid": "https://orcid.org/0000-0003-1653-0658",
       "primary_affiliation": "University of Virginia",
       "affiliations": [
@@ -1212,10 +1212,17 @@
         "Fogarty International Center",
         "Northern Arizona University"
       ],
-      "paper_count": 69,
+      "paper_count": 74,
       "last_year": 2026,
       "first_year": 2017,
       "papers": [
+        {
+          "key": "conference-papers|40",
+          "title": "Optimizing Wastewater Surveillance Sites for COVID-19 Hospitalization Forecasting Across U.S. States",
+          "year": 2026,
+          "section": "Conference and Workshop Papers",
+          "pos": 6
+        },
         {
           "key": "journal-articles|43",
           "title": "Integrated framework to study genomic surveillance of selective sweeps in multivariants dynamics",
@@ -1231,11 +1238,25 @@
           "pos": 22
         },
         {
+          "key": "tech-reports|14",
+          "title": "IDOBE: Infectious Disease Outbreak forecasting Benchmark Ecosystem",
+          "year": 2026,
+          "section": "Technical Reports and Preprints",
+          "pos": 7
+        },
+        {
           "key": "tech-reports|15",
           "title": "Adaptive multi-model ensembles for improved epidemic projections and decision support",
           "year": 2026,
           "section": "Technical Reports and Preprints",
           "pos": 24
+        },
+        {
+          "key": "tech-reports|17",
+          "title": "EpiFlow: A framework for improving the utility of wastewater signals for disease forecasting",
+          "year": 2026,
+          "section": "Technical Reports and Preprints",
+          "pos": 10
         },
         {
           "key": "tech-reports|18",
@@ -1285,6 +1306,13 @@
           "year": 2024,
           "section": "Conference and Workshop Papers",
           "pos": 14
+        },
+        {
+          "key": "conference-papers|32",
+          "title": "Network Agency: An Agent-based Model of Forced Migration from Ukraine",
+          "year": 2024,
+          "section": "Conference and Workshop Papers",
+          "pos": 13
         },
         {
           "key": "conference-papers|34",
@@ -1665,6 +1693,13 @@
           "pos": 4
         },
         {
+          "key": "journal-articles|7",
+          "title": "Calibrating a Stochastic, Agent-Based Model Using Quantile-Based Emulation",
+          "year": 2018,
+          "section": "Journal Articles",
+          "pos": 5
+        },
+        {
           "key": "conference-papers|10",
           "title": "Epidemic Forecasting by Combining Agent-Based Models and Smart Beam-Particle Filtering Framework",
           "year": 2017,
@@ -1701,7 +1736,9 @@
         }
       ],
       "openalex_ids": [
-        "https://openalex.org/A5020293284"
+        "https://openalex.org/A5020293284",
+        "https://openalex.org/A5135999558",
+        "https://openalex.org/A5134200133"
       ],
       "consortium_only": false,
       "is_self": false
@@ -9696,60 +9733,6 @@
       ],
       "openalex_ids": [
         "https://openalex.org/A5076410479"
-      ],
-      "consortium_only": false,
-      "is_self": false
-    },
-    {
-      "name": "Madhav Marathe",
-      "orcid": "https://orcid.org/0000-0003-1653-0658",
-      "primary_affiliation": "University of Virginia",
-      "affiliations": [
-        "University of Virginia"
-      ],
-      "paper_count": 5,
-      "last_year": 2026,
-      "first_year": 2018,
-      "papers": [
-        {
-          "key": "conference-papers|40",
-          "title": "Optimizing Wastewater Surveillance Sites for COVID-19 Hospitalization Forecasting Across U.S. States",
-          "year": 2026,
-          "section": "Conference and Workshop Papers",
-          "pos": 6
-        },
-        {
-          "key": "tech-reports|14",
-          "title": "IDOBE: Infectious Disease Outbreak forecasting Benchmark Ecosystem",
-          "year": 2026,
-          "section": "Technical Reports and Preprints",
-          "pos": 7
-        },
-        {
-          "key": "tech-reports|17",
-          "title": "EpiFlow: A framework for improving the utility of wastewater signals for disease forecasting",
-          "year": 2026,
-          "section": "Technical Reports and Preprints",
-          "pos": 10
-        },
-        {
-          "key": "conference-papers|32",
-          "title": "Network Agency: An Agent-based Model of Forced Migration from Ukraine",
-          "year": 2024,
-          "section": "Conference and Workshop Papers",
-          "pos": 13
-        },
-        {
-          "key": "journal-articles|7",
-          "title": "Calibrating a Stochastic, Agent-Based Model Using Quantile-Based Emulation",
-          "year": 2018,
-          "section": "Journal Articles",
-          "pos": 5
-        }
-      ],
-      "openalex_ids": [
-        "https://openalex.org/A5135999558",
-        "https://openalex.org/A5134200133"
       ],
       "consortium_only": false,
       "is_self": false
@@ -21554,7 +21537,7 @@
       "is_self": false
     },
     {
-      "name": "DENISE M. TONEY",
+      "name": "Denise M. Toney",
       "orcid": "https://orcid.org/0009-0001-3408-7410",
       "primary_affiliation": "Department of General Services",
       "affiliations": [

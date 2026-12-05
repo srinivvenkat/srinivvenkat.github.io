@@ -214,6 +214,20 @@ def rekey(bib, key):
     return re.sub(r"^(\s*@\w+\s*\{)[^,]*,", rf"\g<1>{key},", bib.strip(), count=1)
 
 
+# Author spellings to unify across records, so one person reads the same in every
+# entry (and matches the co-author network's name). Matched as a whole BibTeX name.
+AUTHOR_NAMES = {
+    "Marathe, Madhav V.": "Marathe, Madhav",
+    "Marathe, Madhav V": "Marathe, Madhav",
+}
+
+
+def fix_names(bib):
+    for old, new in AUTHOR_NAMES.items():
+        bib = re.sub(r"(?<=[{\s])" + re.escape(old) + r"(?=\s+and\b|\s*\})", new, bib)
+    return bib
+
+
 def tidy(bib):
     """One field per line, two-space indent. Publishers vary wildly; this doesn't."""
     bib = re.sub(r"\s+", " ", bib.strip())
@@ -309,7 +323,7 @@ def main():
             if not match_check(bib, text):
                 misaimed.append(key)
                 continue
-            out[key] = tidy(rekey(bib, make_key(bib, used)))
+            out[key] = fix_names(tidy(rekey(bib, make_key(bib, used))))
             overridden += 1
             continue
 
@@ -335,7 +349,7 @@ def main():
                 continue
             cache[cache_key] = bib
 
-        out[key] = tidy(rekey(bib, make_key(bib, used)))
+        out[key] = fix_names(tidy(rekey(bib, make_key(bib, used))))
 
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), indent=1)
     json.dump({"entries": out}, open(OUT, "w", encoding="utf-8"),

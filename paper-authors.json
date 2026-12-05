@@ -1,5 +1,5 @@
 {
-  "_readme": "Full, ordered author list per publication, keyed by '<section-id>|<entry-number>' to match the <section id> and <li value> in publications.html. js/pub-authors.js fetches this at load time and turns each condensing ellipsis ('...') in a citation into a hoverable button that reveals the complete list. Names are taken verbatim from OpenAlex (via tools/.openalex_cache.json), or, for papers OpenAlex does not index yet, from tools/paper-authors-overrides.json; anything in neither is omitted (its ellipsis stays plain text). Regenerate with tools/build_paper_authors.py.",
+  "_readme": "Full, ordered author list per publication, keyed by '<section-id>|<entry-number>' to match the <section id> and <li value> in publications.html. js/pub-authors.js fetches this at load time and turns each condensing ellipsis ('...') in a citation into a hoverable button that reveals the complete list. Names are taken from OpenAlex, normalized by build_authors.display_name (via tools/.openalex_cache.json), or, for papers OpenAlex does not index yet, from tools/paper-authors-overrides.json; anything in neither is omitted (its ellipsis stays plain text). Regenerate with tools/build_paper_authors.py.",
   "count": 101,
   "source": "OpenAlex (https://openalex.org)",
   "entries": {
@@ -10,13 +10,13 @@
       "Bryan Leroy Lewis",
       "Adam Sadilek",
       "Srinivasan Venkatramanan",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "book-chapters|2": [
       "Aniruddha Adiga",
       "Bryan Leroy Lewis",
       "Simon A. Levin",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "H. Vincent Poor",
       "S. S. Ravi",
       "Daniel J. Rosenkrantz",
@@ -34,14 +34,14 @@
       "Henning Mortveit",
       "Bryan Leroy Lewis",
       "Justin Crow",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "NSSAC-BII team"
     ],
     "journal-articles|44": [
       "Thomas Mcandrew",
       "Maimuna Shahnaz Majumder",
       "Andrew A. Lover",
-      "Srini Venkatramanan",
+      "Srinivasan Venkatramanan",
       "Paolo Bocchini",
       "Tamay Besiroglu",
       "Allison Codi",
@@ -59,7 +59,7 @@
       "Bryan Leroy Lewis",
       "H. Vincent Poor",
       "Simon A. Levin",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "journal-articles|42": [
       "Sara L. Loo",
@@ -98,7 +98,7 @@
       "Srinivasan Venkatramanan",
       "Bryan Leroy Lewis",
       "Jiangzhuo Chen",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "M. Ben-Nun",
       "James Turtle",
       "Pete Riley",
@@ -116,8 +116,8 @@
       "Parantapa Bhattacharya",
       "Srinivasan Venkatramanan",
       "Mandy Wilson",
-      "Chris L Barrett",
-      "MADHAV V. MARATHE"
+      "Christopher L. Barrett",
+      "Madhav Marathe"
     ],
     "journal-articles|40": [
       "Chen Chen",
@@ -131,8 +131,8 @@
       "Justin Crow",
       "Rekha Singh",
       "Alexandra J. Lorentz",
-      "DENISE M. TONEY",
-      "MADHAV V. MARATHE"
+      "Denise M. Toney",
+      "Madhav Marathe"
     ],
     "journal-articles|39": [
       "Sarabeth M. Mathis",
@@ -165,8 +165,8 @@
       "Shalina Omar",
       "Prasith Baccam",
       "Heidi Gurung",
-      "Brad T. Suchoski",
-      "Steve A. Stage",
+      "Bradley T. Suchoski",
+      "Steven A. Stage",
       "Marco Ajelli",
       "Allisandra G. Kummer",
       "Maria Litvinova",
@@ -236,7 +236,7 @@
       "Benjamin Hurt",
       "Gursharn Kaur",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Srinivasan Venkatramanan",
       "Patrick Butler",
       "Andrew Farabow",
@@ -263,7 +263,7 @@
       "Erik Rosenstrom",
       "William J. M. Probert",
       "Rebecca K. Borchering",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Bryan Leroy Lewis",
       "Srinivasan Venkatramanan",
       "Shaun Truelove",
@@ -279,7 +279,7 @@
       "Henning Mortveit",
       "Srinivasan Venkatramanan",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "journal-articles|35": [
       "Parantapa Bhattacharya",
@@ -299,7 +299,7 @@
       "Abhijin Adiga",
       "Shawn T. Brown",
       "Christopher L. Barrett",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "journal-articles|34": [
       "Przemyslaw Jerzy Porebski",
@@ -310,7 +310,7 @@
       "Mandy Wilson",
       "Jiangzhuo Chen",
       "Anil Kumar S. Vullikanti",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Bryan Leroy Lewis"
     ],
     "journal-articles|33": [
@@ -349,8 +349,8 @@
       "Daniel J. Wilson",
       "Sid Baccam",
       "Heidi Gurung",
-      "Steve Stage",
-      "Brad T. Suchoski",
+      "Steven A. Stage",
+      "Bradley T. Suchoski",
       "Lei Gao",
       "Zhiling Gu",
       "Myungjin Kim",
@@ -373,7 +373,7 @@
       "Shaun Truelove",
       "Matt Kinsey",
       "Luke C. Mullany",
-      "Kaitlin Rainwater‐Lovett",
+      "Kaitlin Rainwater-Lovett",
       "Lauren Shin",
       "Katharine Tallaksen",
       "Shelby Wilson",
@@ -411,7 +411,7 @@
       "Benjamin Hurt",
       "Gursharn Kaur",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Akhil Sai Peddireddy",
       "Przemyslaw Jerzy Porebski",
       "Srinivasan Venkatramanan",
@@ -464,7 +464,7 @@
       "Spencer J. Fox",
       "Lauren W. Ancel",
       "Przemyslaw Jerzy Porebski",
-      "Srini Venkatramanan",
+      "Srinivasan Venkatramanan",
       "Aniruddha Adiga",
       "Benjamin Hurt",
       "Brian Klahn",
@@ -477,7 +477,7 @@
       "Dustin Machi",
       "Anil Kumar S. Vullikanti",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Harry Hochheiser",
       "Michael C. Runge",
       "Katriona Shea",
@@ -499,7 +499,7 @@
       "Burton H. Singer",
       "David A. Leblang",
       "Rita R. Colwell",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "journal-articles|30": [
       "Emily Howerton",
@@ -521,7 +521,7 @@
       "Teresa K. Yamana",
       "Sen Pei",
       "Jeffrey L. Shaman",
-      "Kaitlin Rainwater‐Lovett",
+      "Kaitlin Rainwater-Lovett",
       "Matt Kinsey",
       "Kate Tallaksen",
       "Shelby Wilson",
@@ -562,7 +562,7 @@
       "Lauren W. Ancel",
       "Ajitesh Srivastava",
       "Przemyslaw Jerzy Porebski",
-      "Srini Venkatramanan",
+      "Srinivasan Venkatramanan",
       "Aniruddha Adiga",
       "Bryan Leroy Lewis",
       "Brian Klahn",
@@ -571,7 +571,7 @@
       "Jiangzhuo Chen",
       "Henning Mortveit",
       "Amanda Wilson",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Stefan Hoops",
       "Parantapa Bhattacharya",
       "Dustin Machi",
@@ -604,7 +604,7 @@
       "Benjamin E. Schaffer",
       "H. Vincent Poor",
       "Simon A. Levin",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "journal-articles|28": [
       "Pragati Venkata Prasad",
@@ -672,8 +672,8 @@
       "Isti Rodiah",
       "Prasith Baccam",
       "Heidi Gurung",
-      "Steven Stage",
-      "Bradley Suchoski",
+      "Steven A. Stage",
+      "Bradley T. Suchoski",
       "Jozef Budzinski",
       "Robert L. Walraven",
       "Inmaculada Villanueva",
@@ -736,7 +736,7 @@
       "Aniruddha Adiga",
       "Benjamin Hurt",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Przemyslaw Jerzy Porebski",
       "Srinivasan Venkatramanan",
       "Rafał Bartczuk",
@@ -780,7 +780,7 @@
       "Jessica Kerr",
       "Jeremy U. Espino",
       "Harry Hochheiser",
-      "Kaitlin Rainwater‐Lovett",
+      "Kaitlin Rainwater-Lovett",
       "Matt Kinsey",
       "Kate Tallaksen",
       "Shelby Wilson",
@@ -797,7 +797,7 @@
       "Alessandro Vespignani",
       "Ajitesh Srivastava",
       "Przemyslaw Jerzy Porebski",
-      "Srini Venkatramanan",
+      "Srinivasan Venkatramanan",
       "Aniruddha Adiga",
       "Bryan Leroy Lewis",
       "Brian Klahn",
@@ -806,7 +806,7 @@
       "Jiangzhuo Chen",
       "Henning Mortveit",
       "Amanda Wilson",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Stefan Hoops",
       "Parantapa Bhattacharya",
       "Dustin Machi",
@@ -836,7 +836,7 @@
       "Thomas McAndrew",
       "Maimuna Shahnaz Majumder",
       "Andrew A. Lover",
-      "Srini Venkatramanan",
+      "Srinivasan Venkatramanan",
       "Paolo Bocchini",
       "Tamay Besiroglu",
       "Allison Codi",
@@ -867,7 +867,7 @@
       "Jarad Niemi",
       "Ariane Stark",
       "Apurv Shah",
-      "Nutcha Wattanchit",
+      "Nutcha Wattanachit",
       "Martha Zorn",
       "Nicholas G Reich",
       "Tilmann Gneiting",
@@ -895,7 +895,7 @@
       "Aniruddha Adiga",
       "Benjamin Hurt",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Akhil Sai Peddireddy",
       "Przemyslaw Jerzy Porebski",
       "Srinivasan Venkatramanan",
@@ -1077,7 +1077,7 @@
       "Abhishek Mallela",
       "Ely F. Miller",
       "Jacob Neumann",
-      "Richard A. Posner",
+      "Richard G. Posner",
       "Russell D. Wolfinger",
       "Lauren A Castro",
       "Geoffrey Colin Fairchild",
@@ -1088,7 +1088,7 @@
       "Mark J. Panaggio",
       "Matt Kinsey",
       "Luke C. Mullany",
-      "Kaitlin Rainwater‐Lovett",
+      "Kaitlin Rainwater-Lovett",
       "Lauren Shin",
       "Katharine Tallaksen",
       "Shelby Wilson",
@@ -1149,7 +1149,7 @@
       "Prasith Baccam",
       "Heidi Gurung",
       "Steven A. Stage",
-      "Brad T. Suchoski",
+      "Bradley T. Suchoski",
       "Chung Yan Fong",
       "Dit‐Yan Yeung",
       "Bijaya Adhikari",
@@ -1279,7 +1279,7 @@
     "journal-articles|23": [
       "Zakaria Mehrab",
       "Aniruddha Adiga",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Srinivasan Venkatramanan",
       "Samarth Swarup"
     ],
@@ -1300,8 +1300,8 @@
       "Kate Tallaksen",
       "Shelby Wilson",
       "Lauren Shin",
-      "Kaitlin Rainwater‐Lovett",
-      "Joseph C Lemairtre",
+      "Kaitlin Rainwater-Lovett",
+      "Joseph C. Lemaitre",
       "Juan Dent",
       "Joshua Kaminsky",
       "Elizabeth C. Lee",
@@ -1326,7 +1326,7 @@
       "Benjamin Hurt",
       "Jiangzhuo Chen",
       "Anil Kumar S. Vullikanti",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Stefan Hoops",
       "Parantapa Bhattacharya",
       "Dustin Machi",
@@ -1368,7 +1368,7 @@
       "Henning Mortveit",
       "Stephen Eubank",
       "Christopher L. Barrett",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "journal-articles|20": [
       "Jiangzhuo Chen",
@@ -1380,8 +1380,8 @@
       "Bryan Leroy Lewis",
       "Wen You",
       "Stephen Eubank",
-      "MADHAV V. MARATHE",
-      "Chris Barrett",
+      "Madhav Marathe",
+      "Christopher L. Barrett",
       "Achla Marathe"
     ],
     "journal-articles|19": [
@@ -1398,7 +1398,7 @@
       "Moritz U. G. Kraemer",
       "David L. Blazes",
       "Wirichada Pan Ngum",
-      "Alessandro Vespigiani",
+      "Alessandro Vespignani",
       "Suzanne E. Mate",
       "Sheetal Prakash Silal",
       "Sasikiran Kandula",
@@ -1438,7 +1438,7 @@
       "Lauren Shin",
       "Molly Gallagher",
       "Luke C. Mullany",
-      "Kaitlin Rainwater‐Lovett",
+      "Kaitlin Rainwater-Lovett",
       "Joseph C. Lemaitre",
       "Juan Dent",
       "Kyra H. Grantz",
@@ -1470,7 +1470,7 @@
       "Benjamin Hurt",
       "Jiangzhuo Chen",
       "Anil Kumar S. Vullikanti",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Jessica M. Healy",
       "Rachel B. Slayton",
       "Matthew Biggerstaff",
@@ -1495,7 +1495,7 @@
       "Zane Reynolds",
       "Anil Kumar S. Vullikanti",
       "Lijing Wang",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "journal-articles|16": [
       "Anju Sharma Poudel",
@@ -1510,14 +1510,14 @@
       "Aniruddha Adiga",
       "Devdatt Dubhashi",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Srinivasan Venkatramanan",
       "Anil Kumar S. Vullikanti"
     ],
     "journal-articles|14": [
       "Aniruddha Adiga",
       "Jiangzhuo Chen",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Henning Mortveit",
       "Srinivasan Venkatramanan",
       "Anil Kumar S. Vullikanti"
@@ -1531,8 +1531,8 @@
       "Srinivasan Venkatramanan",
       "Wen You",
       "Stephen Eubank",
-      "MADHAV V. MARATHE",
-      "Chris Barrett",
+      "Madhav Marathe",
+      "Christopher L. Barrett",
       "Achla Marathe"
     ],
     "journal-articles|12": [
@@ -1540,7 +1540,7 @@
       "Parantapa Bhattacharya",
       "Jiangzhuo Chen",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Srinivasan Venkatramanan",
       "Anil Kumar S. Vullikanti"
     ],
@@ -1549,7 +1549,7 @@
       "Irene Anne Eckstrand",
       "Bryan Leroy Lewis",
       "Srinivasan Venkatramanan",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Christopher L. Barrett"
     ],
     "journal-articles|10": [
@@ -1563,7 +1563,7 @@
       "Sichao Wu",
       "B. Shi",
       "Achla Marathe",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Stephen Eubank",
       "Lalit Prasad Sah",
       "A.P. Giri",
@@ -1582,7 +1582,7 @@
       "Sandeep Gupta",
       "Dave Higdon",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Henning Mortveit",
       "Anil Kumar S. Vullikanti"
     ],
@@ -1611,7 +1611,7 @@
       "Jiangzhuo Chen",
       "Dave Higdon",
       "Anil Kumar S. Vullikanti",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "journal-articles|3": [
       "Farzaneh Sadat Tabataba",
@@ -1620,7 +1620,7 @@
       "Srinivasan Venkatramanan",
       "Jiangzhuo Chen",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "journal-articles|2": [
       "Yan Wu",
@@ -1649,7 +1649,7 @@
       "Baltazar Espinoza",
       "Yiqi Su",
       "Priya Pitre",
-      "Srini Venkatramanan",
+      "Srinivasan Venkatramanan",
       "Naren Ramakrishnan",
       "Anil Vullikanti"
     ],
@@ -1657,7 +1657,7 @@
       "Srikar Mutnuri",
       "Aniruddha Adiga",
       "Srinivasan Venkatramanan",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|37": [
       "Zakaria Mehrab",
@@ -1667,31 +1667,31 @@
       "samarth swarup",
       "Bryan Leroy Lewis",
       "David A. Leblang",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|36": [
       "Zakaria Mehrab",
       "S. S. Ravi",
       "Logan Stundal",
       "Samarth Swarup",
-      "Srini Venkatramanan",
+      "Srinivasan Venkatramanan",
       "Bryan Leroy Lewis",
       "Henning Mortveit",
       "David A. Leblang",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|35": [
       "Srikar Mutnuri",
       "Aniruddha Adiga",
       "Srinivasan Venkatramanan",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|34": [
       "Sifat Afroj Moon",
       "Jiangzhuo Chen",
       "Baltazar Espinoza",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Joseph Outten",
       "Srinivasan Venkatramanan",
       "Anil Kumar S. Vullikanti",
@@ -1701,7 +1701,7 @@
       "Zakaria Mehrab",
       "Logan Stundal",
       "samarth swarup",
-      "Srinivasan Venaktramanan",
+      "Srinivasan Venkatramanan",
       "Bryan Leroy Lewis",
       "Henning Mortveit",
       "Christopher B. Barrett",
@@ -1710,7 +1710,7 @@
       "Alison P. Galvani",
       "Burton H. Singer",
       "David A. Leblang",
-      "Rita Colwell",
+      "Rita R. Colwell",
       "Madhav Marathe"
     ],
     "conference-papers|31": [
@@ -1719,7 +1719,7 @@
       "Srinivasan Venkatramanan",
       "Samarth Swarup",
       "Bryan Leroy Lewis",
-      "Henning S. Mortveit",
+      "Henning Mortveit",
       "Christopher L. Barrett",
       "Abhishek Pandey",
       "Chad R. Wells",
@@ -1728,14 +1728,14 @@
       "Seyed M. Moghadas",
       "David A. Leblang",
       "Rita R. Colwell",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|30": [
       "Aniruddha Adiga",
       "Benjamin Hurt",
       "Gursharn Kaur",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Przemyslaw Jerzy Porebski",
       "Srinivasan Venkatramanan",
       "Ambedkar Dukkipati",
@@ -1757,7 +1757,7 @@
       "Przemyslaw Jerzy Porebski",
       "Srinivasan Venkatramanan",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|27": [
       "Aniruddha Adiga",
@@ -1767,7 +1767,7 @@
       "Przemyslaw Jerzy Porebski",
       "Srinivasan Venkatramanan",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|26": [
       "Jiangzhuo Chen",
@@ -1786,7 +1786,7 @@
       "Maier Fenster",
       "Stephen Eubank",
       "Christopher L. Barrett",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|24": [
       "Lijing Wang",
@@ -1794,7 +1794,7 @@
       "Jiangzhuo Chen",
       "Adam Sadilek",
       "Srinivasan Venkatramanan",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|23": [
       "Parantapa Bhattacharya",
@@ -1814,7 +1814,7 @@
       "Abhijin Adiga",
       "Shawn T. Brown",
       "Christopher L. Barrett",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|22": [
       "Stefan Hoops",
@@ -1834,8 +1834,8 @@
       "Brooke Rossheim",
       "Chris A. Ghaemmaghami",
       "Rebecca Early",
-      "Chris Barrett",
-      "MADHAV V. MARATHE",
+      "Christopher L. Barrett",
+      "Madhav Marathe",
       "Carter C. Price"
     ],
     "conference-papers|21": [
@@ -1846,7 +1846,7 @@
       "Przemyslaw Jerzy Porebski",
       "Srinivasan Venkatramanan",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|20": [
       "Alok Talekar",
@@ -1854,12 +1854,12 @@
       "Nidhin Koshy Vaidhiyan",
       "Gaurav Aggarwal",
       "Jiangzhuo Chen",
-      "Srini Venkatramanan",
+      "Srinivasan Venkatramanan",
       "Lijing Wang",
       "Aniruddha Adiga",
       "Adam Sadilek",
       "Ashish V. Tendulkar",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Rajesh Sundaresan",
       "Milind Tambe"
     ],
@@ -1875,7 +1875,7 @@
       "Arindam Fadikar",
       "Tom Maiden",
       "Christopher L. Barrett",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|18": [
       "Lijing Wang",
@@ -1892,7 +1892,7 @@
       "Samarth Swarup",
       "Amol Kapoor",
       "Milind Tambe",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|17": [
       "Lijing Wang",
@@ -1900,7 +1900,7 @@
       "Srinivasan Venkatramanan",
       "Jiangzhuo Chen",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|16": [
       "Akhil Sai Peddireddy",
@@ -1914,7 +1914,7 @@
       "Parantapa Bhattacharya",
       "Shirish Dumbre",
       "Erin Raymond",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|15": [
       "Prathyush Sambaturu",
@@ -1928,7 +1928,7 @@
       "Srinivasan Venkatramanan",
       "Bryan Kaperick",
       "Stephen Eubank",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Achla Marathe",
       "Abhijin Adiga"
     ],
@@ -1943,7 +1943,7 @@
       "Sichao Wu",
       "Bowen Shi",
       "Achla Marathe",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Stephen Eubank",
       "Lalit Prasad Sah",
       "A. P. Giri",
@@ -1963,25 +1963,25 @@
       "Srinivasan Venkatramanan",
       "Jiangzhuo Chen",
       "Dave Higdon",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "conference-papers|9": [
       "Srinivasan Venkatramanan",
       "Jiangzhuo Chen",
       "Sandeep Gupta",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Henning Mortveit",
       "Anil Kumar S. Vullikanti"
     ],
     "conference-papers|8": [
       "Yan Wu",
-      "Srini Venkat",
+      "Srinivasan Venkatramanan",
       "Dah Ming Chiu"
     ],
     "conference-papers|7": [
       "Abhijin Adiga",
-      "Srini Venkat",
+      "Srinivasan Venkatramanan",
       "Anil Kumar S. Vullikanti"
     ],
     "conference-papers|6": [
@@ -2102,7 +2102,7 @@
       "Joseph C. Lemaitre",
       "Aniruddha Adiga",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Nibir Chandra Mandal",
       "Stephen Turner",
       "Naren Ramakrishnan",
@@ -2126,7 +2126,7 @@
     ],
     "tech-reports|16": [
       "Rituparna Datta",
-      "Srini Venkatramanan",
+      "Srinivasan Venkatramanan",
       "Bryan L. Lewis",
       "Y W Su",
       "Harry Hochheiser",
@@ -2160,7 +2160,7 @@
       "Przemyslaw Jerzy Porebski",
       "Aniruddha Adiga",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Fardad Haghpanah",
       "Eili Y. Klein",
       "Sara L. Loo",
@@ -2192,7 +2192,7 @@
       "Geoffrey Fox",
       "Madhav Marathe",
       "Harry Hochheiser",
-      "Srini Venkatramanan"
+      "Srinivasan Venkatramanan"
     ],
     "tech-reports|13": [
       "Anjalika Nande",
@@ -2210,14 +2210,14 @@
       "M. Ben-Nun",
       "Kaiming Bi",
       "Anass Bouchnita",
-      "J. D.Z. Chen",
+      "Jiangzhuo Chen",
       "Matteo Chinazzi",
       "Spencer J. Fox",
       "Alison L. Hill",
       "Harry Hochheiser",
       "Joseph C. Lemaitre",
       "Sara L. Loo",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Lauren W. Ancel",
       "Claire Pearson",
       "Przemyslaw Jerzy Porebski",
@@ -2240,17 +2240,17 @@
       "Gaia Dempsey",
       "Alex Telionis",
       "Justin Crow",
-      "Chris Barrett",
-      "MADHAV V. MARATHE"
+      "Christopher L. Barrett",
+      "Madhav Marathe"
     ],
     "tech-reports|11": [
       "Aniruddha Adiga",
       "Siva Athreya",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Jagadish Midthala",
       "Nihesh Rathod",
       "Rajesh Sundaresan",
-      "Srinivasan Venkataramanan",
+      "Srinivasan Venkatramanan",
       "Sarath Yasodharan"
     ],
     "tech-reports|10": [
@@ -2258,14 +2258,14 @@
       "Wen You",
       "Jiangzhuo Chen",
       "John Krulick",
-      "Srini Venkatramanan",
+      "Srinivasan Venkatramanan",
       "Achla Marathe"
     ],
     "tech-reports|9": [
       "Aniruddha Adiga",
       "Siva Athreya",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Nihesh Rathod",
       "Rajesh Sundaresan",
       "Samarth Swarup",
@@ -2289,16 +2289,16 @@
       "Maier Fenster",
       "Stephen Eubank",
       "Christopher L. Barrett",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "tech-reports|7": [
       "Zakaria Mehrab",
       "Akhilandeshwari Goud Ranga",
       "Debarati Sarkar",
       "Srinivasan Venkatramanan",
-      "Youngyun Chung Baek",
+      "Young Yun Baek",
       "Samarth Swarup",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "tech-reports|6": [
       "Neo Wu",
@@ -2306,7 +2306,7 @@
       "Bradley Green",
       "Kathryn Rough",
       "Srinivasan Venkatramanan",
-      "MADHAV V. MARATHE",
+      "Madhav Marathe",
       "Paul Eastham",
       "Adam Sadilek",
       "Shawn O’Banion"
@@ -2325,7 +2325,7 @@
       "Bryan Leroy Lewis",
       "Samarth Swarup",
       "Milind Tambe",
-      "MADHAV V. MARATHE"
+      "Madhav Marathe"
     ],
     "tech-reports|4": [
       "Aniruddha Adiga",
@@ -2355,8 +2355,8 @@
       "Stephen Eubank",
       "Young Yun Baek",
       "Bryan Leroy Lewis",
-      "MADHAV V. MARATHE",
-      "Chris Barrett"
+      "Madhav Marathe",
+      "Christopher L. Barrett"
     ],
     "tech-reports|2": [
       "Srinivasan Venkatramanan",
@@ -2405,7 +2405,7 @@
       "Joshua Macdonald",
       "Tijs Alleman",
       "Claire Perrin Smith",
-      "Erica Carcelen",
+      "Erica C. Carcelén",
       "Abas Shkembi",
       "Katie Yan",
       "Harry Hochheiser",
