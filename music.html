@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music tracks · Srini Venkatramanan</title>
+<meta name="description" content="Music tracks by Srinivasan (Srini) Venkatramanan, streamed from SoundCloud.">
+<!-- Social sharing (Open Graph / Twitter Card) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srini Venkatramanan">
+<meta property="og:title" content="Music tracks">
+<meta property="og:description" content="Music tracks by Srinivasan (Srini) Venkatramanan, streamed from SoundCloud.">
+<meta property="og:url" content="https://srinivvenkat.github.io/music.html">
+<meta property="og:image" content="https://srinivvenkat.github.io/assets/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Srini Venkatramanan, Research Assistant Professor, Biocomplexity Institute, University of Virginia">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Music tracks">
+<meta name="twitter:description" content="Music tracks by Srinivasan (Srini) Venkatramanan, streamed from SoundCloud.">
+<meta name="twitter:image" content="https://srinivvenkat.github.io/assets/og-card.jpg">
+<meta name="twitter:image:alt" content="Srini Venkatramanan, Research Assistant Professor, Biocomplexity Institute, University of Virginia">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=27">
+<script src="https://w.soundcloud.com/player/api.js" defer></script>
+<script src="js/music.js?v=1" defer></script>
+<script src="js/back-to-top.js?v=1" defer></script>
+</head>
+<body id="top">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <div class="site-title"><a href="index.html">Srini Venkatramanan</a></div>
+    <nav class="site-nav" aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="talks.html">Talks</a>
+      <a href="funding.html">Funding</a>
+      <a href="mentoring.html">Mentoring</a>
+      <a href="service.html">Service</a>
+      <a href="playground.html" class="active">Playground</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Music tracks</h1>
+    <p>A record shelf of tracks from my <a href="https://soundcloud.com/sriniv_venkat">SoundCloud</a>. Pick a sleeve to play it.</p>
+  </div>
+</section>
+
+<main id="main" class="music" tabindex="-1">
+  <div class="container">
+
+    <!-- SoundCloud's own player does the streaming and, on its own, lists every
+         track, so the page works without the script. js/music.js reads the track
+         list from it and lays the tracks out as a shelf below; new uploads show
+         up without a change here. -->
+    <section id="tracks">
+      <h2 class="sr-only">Tracks</h2>
+      <div class="music-deck">
+        <iframe id="sc-player" title="SoundCloud player" height="450" allow="autoplay"
+          src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fsriniv_venkat&amp;color=%23e57200&amp;auto_play=false&amp;show_user=true&amp;show_playcount=false"></iframe>
+      </div>
+      <ul class="shelf" id="shelf" hidden></ul>
+      <p class="music-more"><a href="https://soundcloud.com/sriniv_venkat">Follow along on SoundCloud &rarr;</a></p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>Srinivasan (Srini) Venkatramanan &middot; Biocomplexity Institute, University of Virginia</div>
+    <div class="footer-links">
+      <a href="mailto:srini@virginia.edu">srini@virginia.edu</a>
+      <a href="SV_CV.pdf" download="Venkatramanan_CV_2026-12.pdf">CV</a>
+      <a href="press.html">Press</a>
+      <span>Last updated <time datetime="2026-12-26">26 December 2026</time></span>
+      <span>&copy; 2026</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
