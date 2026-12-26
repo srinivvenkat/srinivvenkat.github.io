@@ -719,18 +719,9 @@ ol.pub-list li::marker {
   font-weight: 600;
 }
 
-/* Two projects to a row. A project alone in its section runs the full width
-   instead, cover on the left and text beside it. */
+/* Two projects to a row. */
 @media (min-width: 641px) {
   .card--project { flex-basis: calc((100% - 20px) / 2); }
-  .card--project.card--wide { flex-direction: row; flex-basis: 100%; }
-  .card--wide .card-cover {
-    width: 50%;
-    align-self: flex-start;
-    border-bottom: 0;
-  }
-  .card--wide .card-body { justify-content: center; }
-  .card--wide .card-body p { flex: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1651,6 +1642,119 @@ main:focus {
 
 @media (prefers-reduced-motion: reduce) {
   .pub-flash { animation: none; }
+}
+
+/* ------------------------------------------------------------------ */
+/* Music tracks (js/music.js)                                          */
+/* ------------------------------------------------------------------ */
+.music {
+  background: #17120f;
+  color: #f3ece4;
+}
+
+.music-deck iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 36px 20px;
+  list-style: none;
+  margin: 40px 0 0;
+  padding: 0;
+}
+
+.record {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.record:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 6px;
+  border-radius: 4px;
+}
+
+/* The sleeve leaves room on its right for the disc to slide out. */
+.record-art {
+  position: relative;
+  display: block;
+  width: 80%;
+  aspect-ratio: 1;
+  margin-bottom: 14px;
+}
+
+.record-sleeve {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 10px;
+  border-radius: 3px;
+  background: #c8452d center / cover;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 2.6rem;
+  line-height: 1;
+}
+
+.record-disc {
+  position: absolute;
+  inset: 3%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, #17120f 0 4%, var(--orange) 4.5% 17%, transparent 17.5%),
+    conic-gradient(from 20deg, transparent 0 8%, rgba(255, 255, 255, 0.2) 12%, transparent 17% 58%, rgba(255, 255, 255, 0.2) 62%, transparent 67%),
+    repeating-radial-gradient(circle, #0a0807 0 2px, #2b2420 2.5px 3.5px);
+  transition: left 0.35s ease, right 0.35s ease;
+}
+
+.record:hover .record-disc,
+.record:focus-visible .record-disc,
+.record.is-current .record-disc {
+  left: 28%;
+  right: -22%;
+}
+
+.record.is-playing .record-disc { animation: record-spin 2.4s linear infinite; }
+
+@keyframes record-spin { to { transform: rotate(360deg); } }
+
+.record-title {
+  display: block;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.record.is-current .record-title { color: var(--orange-on-navy); }
+
+.record-meta {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.82rem;
+  color: #b9aca0;
+}
+
+.music-more { margin: 40px 0 0; }
+.music-more a { color: var(--orange-on-navy); font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  .record-disc { transition: none; }
+  .record.is-playing .record-disc { animation: none; }
 }
 
 /* ------------------------------------------------------------------ */
