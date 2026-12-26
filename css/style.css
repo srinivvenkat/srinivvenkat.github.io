@@ -705,8 +705,7 @@ ol.pub-list li::marker {
   .card--area { flex-basis: calc((100% - 40px) / 3); }
 }
 
-/* Playground: project cards reuse the area card, but stay two to a row so the cover
-   art keeps its size. */
+/* Playground: project cards reuse the area card. */
 .card--project { border-top-color: var(--orange); }
 
 .card--project h2 {
@@ -717,10 +716,10 @@ ol.pub-list li::marker {
 /* Says what part AI played in a project, so the page name doesn't have to. */
 .ai-role {
   display: inline-block;
-  margin-left: 6px;
   padding: 1px 8px;
   border: 1px solid var(--navy);
   border-radius: 10px;
+  white-space: nowrap;
   font-family: var(--font-body);
   font-size: 0.72rem;
   font-weight: 600;
@@ -732,10 +731,6 @@ ol.pub-list li::marker {
   flex: none;
   color: var(--text);
   font-weight: 600;
-}
-
-@media (min-width: 901px) {
-  .card--project { flex-basis: calc((100% - 20px) / 2); }
 }
 
 @media (prefers-reduced-motion: reduce) {
