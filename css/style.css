@@ -705,27 +705,12 @@ ol.pub-list li::marker {
   .card--area { flex-basis: calc((100% - 40px) / 3); }
 }
 
-/* Playground: project cards reuse the area card, but stay two to a row so the cover
-   art keeps its size. */
+/* Playground: project cards reuse the area card. */
 .card--project { border-top-color: var(--orange); }
 
-.card--project h2 {
+.card--project h3 {
   font-size: 1.25rem;
   margin-bottom: 0.2em;
-}
-
-/* Says what part AI played in a project, so the page name doesn't have to. */
-.ai-role {
-  display: inline-block;
-  margin-left: 6px;
-  padding: 1px 8px;
-  border: 1px solid var(--navy);
-  border-radius: 10px;
-  font-family: var(--font-body);
-  font-size: 0.72rem;
-  font-weight: 600;
-  line-height: 1.5;
-  vertical-align: middle;
 }
 
 .card--area .card-body .card-tagline {
@@ -734,8 +719,18 @@ ol.pub-list li::marker {
   font-weight: 600;
 }
 
-@media (min-width: 901px) {
+/* Two projects to a row. A project alone in its section runs the full width
+   instead, cover on the left and text beside it. */
+@media (min-width: 641px) {
   .card--project { flex-basis: calc((100% - 20px) / 2); }
+  .card--project.card--wide { flex-direction: row; flex-basis: 100%; }
+  .card--wide .card-cover {
+    width: 50%;
+    align-self: flex-start;
+    border-bottom: 0;
+  }
+  .card--wide .card-body { justify-content: center; }
+  .card--wide .card-body p { flex: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
