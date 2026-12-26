@@ -153,6 +153,23 @@ ul { margin: 0 0 1em; padding-left: 1.25em; }
   box-shadow: inset 0 -3px 0 var(--orange);
 }
 
+/* Temporary "NEW" flair on the AI Play tab. It lives only here, so deleting this
+   one rule removes it from every page. Navy on orange clears 4.5:1. */
+.site-nav a[href$="ai-play.html"]::after {
+  content: "NEW";
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 8px;
+  background: var(--orange-on-navy);
+  color: var(--navy);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  vertical-align: 2px;
+}
+
 /* ------------------------------------------------------------------ */
 /* Hero (home page)                                                     */
 /* ------------------------------------------------------------------ */
@@ -686,6 +703,25 @@ ol.pub-list li::marker {
 
 @media (min-width: 901px) {
   .card--area { flex-basis: calc((100% - 40px) / 3); }
+}
+
+/* AI Play: project cards reuse the area card, but stay two to a row so the cover
+   art keeps its size. */
+.card--project { border-top-color: var(--orange); }
+
+.card--project h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.2em;
+}
+
+.card--area .card-body .card-tagline {
+  flex: none;
+  color: var(--text);
+  font-weight: 600;
+}
+
+@media (min-width: 901px) {
+  .card--project { flex-basis: calc((100% - 20px) / 2); }
 }
 
 @media (prefers-reduced-motion: reduce) {
