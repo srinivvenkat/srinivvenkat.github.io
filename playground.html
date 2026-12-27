@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Playground · Srini Venkatramanan</title>
-<meta name="description" content="Projects by Srinivasan (Srini) Venkatramanan to explore in the browser: Auralize, immersive sonification for public health data; Chorde, live chord detection for the music around you; Raagnostic, swaras, gamakas and ragas in Carnatic recordings; and art: Tamil poems and music tracks.">
+<meta name="description" content="Projects by Srinivasan (Srini) Venkatramanan to explore in the browser: Auralize, immersive sonification for public health data; Chorde, live chord detection for the music around you; Raagnostic, swaras, gamakas and ragas in Carnatic recordings; the games Verbrawl and Atlas at Large; and art: Tamil poems and music tracks.">
 <!-- Social sharing (Open Graph / Twitter Card) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Srini Venkatramanan">
 <meta property="og:title" content="Playground">
-<meta property="og:description" content="Projects by Srinivasan (Srini) Venkatramanan to explore in the browser: Auralize, immersive sonification for public health data; Chorde, live chord detection for the music around you; Raagnostic, swaras, gamakas and ragas in Carnatic recordings; and art: Tamil poems and music tracks.">
+<meta property="og:description" content="Projects by Srinivasan (Srini) Venkatramanan to explore in the browser: Auralize, immersive sonification for public health data; Chorde, live chord detection for the music around you; Raagnostic, swaras, gamakas and ragas in Carnatic recordings; the games Verbrawl and Atlas at Large; and art: Tamil poems and music tracks.">
 <meta property="og:url" content="https://srinivvenkat.github.io/playground.html">
 <meta property="og:image" content="https://srinivvenkat.github.io/assets/og-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -17,11 +17,11 @@
 <meta property="og:image:alt" content="Srini Venkatramanan, Research Assistant Professor, Biocomplexity Institute, University of Virginia">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Playground">
-<meta name="twitter:description" content="Projects by Srinivasan (Srini) Venkatramanan to explore in the browser: Auralize, immersive sonification for public health data; Chorde, live chord detection for the music around you; Raagnostic, swaras, gamakas and ragas in Carnatic recordings; and art: Tamil poems and music tracks.">
+<meta name="twitter:description" content="Projects by Srinivasan (Srini) Venkatramanan to explore in the browser: Auralize, immersive sonification for public health data; Chorde, live chord detection for the music around you; Raagnostic, swaras, gamakas and ragas in Carnatic recordings; the games Verbrawl and Atlas at Large; and art: Tamil poems and music tracks.">
 <meta name="twitter:image" content="https://srinivvenkat.github.io/assets/og-card.jpg">
 <meta name="twitter:image:alt" content="Srini Venkatramanan, Research Assistant Professor, Biocomplexity Institute, University of Virginia">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=28">
+<link rel="stylesheet" href="css/style.css?v=29">
 <script src="js/back-to-top.js?v=1" defer></script>
 </head>
 <body id="top">
@@ -53,13 +53,14 @@
 <main id="main" tabindex="-1">
   <div class="container">
 
-    <!-- Covers are served by each project's own site (same domain), so new art
-         published there shows up here without a change to this page. -->
+    <!-- The Auralize, Chorde and Raagnostic covers are served by each project's own
+         site (same domain), so new art published there shows up here without a
+         change to this page. The other covers are in assets/. -->
     <section id="ai-first">
       <h2>AI-first</h2>
-      <div class="card-grid card-grid--areas card-grid--three">
+      <div class="card-grid card-grid--areas">
 
-        <article class="card card--area card--project">
+        <article class="card card--area card--project card--feature">
           <img class="card-cover" src="/auralize/cover/auralize-cover.svg" alt="Auralize cover: ten flu seasons drawn as curves made of dots" width="2400" height="1350">
           <div class="card-body">
             <h3>Auralize</h3>
@@ -69,10 +70,15 @@
           </div>
         </article>
 
+      </div>
+
+      <h3 id="music-apps">Music apps</h3>
+      <div class="card-grid card-grid--areas">
+
         <article class="card card--area card--project">
           <img class="card-cover" src="/chorde/cover/chorde-cover.svg" alt="Chorde cover: sound-wave bars on colored panels labeled with chord names" width="2400" height="1350">
           <div class="card-body">
-            <h3>Chorde</h3>
+            <h4>Chorde</h4>
             <p class="card-tagline">Live chord detection for the music around you</p>
             <p>Chorde listens to a song or an instrument and names the chords as they are played, building a chart you can correct and play back. It uses AI models for chords and beats to find the tempo, key and bar lines too, and it all runs in your browser, so the sound never leaves your device.</p>
             <a class="card-link" href="https://srinivvenkat.github.io/chorde/">Open Chorde &rarr;</a>
@@ -82,10 +88,35 @@
         <article class="card card--area card--project">
           <img class="card-cover" src="/raagnostic/assets/cover.png" alt="Raagnostic cover: a melody line with oscillations and slides, its swaras written below, beside a wheel of swaras" width="2400" height="1350">
           <div class="card-body">
-            <h3>Raagnostic</h3>
+            <h4>Raagnostic</h4>
             <p class="card-tagline">See the swaras, gamakas and raga in a Carnatic recording</p>
             <p>Play a Carnatic song and watch its melody unfold swara by swara. Raagnostic finds Sa, marks the gamakas, suggests the raga and writes the tune out as notation, all in your browser. It is a work in progress, so treat its raga names and notation as a starting point.</p>
             <a class="card-link" href="https://srinivvenkat.github.io/raagnostic/">Open Raagnostic &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+
+      <h3 id="games">Games</h3>
+      <div class="card-grid card-grid--areas">
+
+        <article class="card card--area card--project">
+          <img class="card-cover" src="assets/verbrawl-cover.png" alt="Verbrawl cover: the name in letter tiles above the words STEAL and LEAST" width="1200" height="675">
+          <div class="card-body">
+            <h4>Verbrawl</h4>
+            <p class="card-tagline">Build words, then steal everyone else&rsquo;s</p>
+            <p>Claim letter tiles, make words, and take your rivals&rsquo; words by adding letters and rearranging them. Race for floating tiles in Hyper space or explore a hex map in Flat Earth. Play the computer or up to five friends, or try the daily puzzle.</p>
+            <a class="card-link" href="https://srinivvenkat.github.io/verbrawl/">Open Verbrawl &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card card--area card--project">
+          <img class="card-cover" src="assets/atlas-cover.png" alt="Atlas at Large cover: a hider and a seeker on a map of London with its train lines" width="1200" height="675">
+          <div class="card-body">
+            <h4>Atlas at Large</h4>
+            <p class="card-tagline">Hide-and-seek on a real transit map</p>
+            <p>Hide at a stop in London, New York, Switzerland or Japan, or hunt the hider down with questions about where they are. The hider can slip away along a line and play cards to throw you off. Play the computer, share a device, or go online with a friend.</p>
+            <a class="card-link" href="https://srinivvenkat.github.io/atlas-at-large/">Open Atlas at Large &rarr;</a>
           </div>
         </article>
 

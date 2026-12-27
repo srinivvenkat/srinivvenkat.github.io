@@ -708,10 +708,14 @@ ol.pub-list li::marker {
 /* Playground: project cards reuse the area card. */
 .card--project { border-top-color: var(--orange); }
 
-.card--project h3 {
+.card--project h3,
+.card--project h4 {
   font-size: 1.25rem;
   margin-bottom: 0.2em;
 }
+
+/* Subheadings between card rows, such as "Games". */
+.card-grid--areas + h3 { margin-top: 32px; }
 
 .card--area .card-body .card-tagline {
   flex: none;
@@ -719,13 +723,17 @@ ol.pub-list li::marker {
   font-weight: 600;
 }
 
-/* Two projects to a row, or three where a section has three. */
+/* Two projects to a row. A feature card takes the whole row, with its cover beside
+   the text once there is room. */
 @media (min-width: 641px) {
   .card--project { flex-basis: calc((100% - 20px) / 2); }
+  .card--feature { flex-basis: 100%; }
 }
 
 @media (min-width: 901px) {
-  .card-grid--three .card--project { flex-basis: calc((100% - 40px) / 3); }
+  .card--feature { flex-direction: row; align-items: center; }
+  .card--feature .card-cover { width: 50%; border-bottom: none; }
+  .card--feature .card-body { padding: 24px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
