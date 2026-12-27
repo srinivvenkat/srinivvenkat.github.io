@@ -719,9 +719,13 @@ ol.pub-list li::marker {
   font-weight: 600;
 }
 
-/* Two projects to a row. */
+/* Two projects to a row, or three where a section has three. */
 @media (min-width: 641px) {
   .card--project { flex-basis: calc((100% - 20px) / 2); }
+}
+
+@media (min-width: 901px) {
+  .card-grid--three .card--project { flex-basis: calc((100% - 40px) / 3); }
 }
 
 @media (prefers-reduced-motion: reduce) {
