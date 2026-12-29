@@ -22,6 +22,7 @@
   var ELLIPSIS = "...";
 
   var popover = null;
+  var openedAt = 0;
   var listEl = null;
   var activeBtn = null;
   var hideTimer = null;
@@ -108,6 +109,7 @@
     if (activeBtn && activeBtn !== btn) activeBtn.setAttribute("aria-expanded", "false");
     activeBtn = btn;
     ensurePopover();
+    if (popover.hidden) openedAt = Date.now();
     fill(btn._authors);
     popover.hidden = false;
     position(btn);
@@ -139,12 +141,22 @@
     btn.title = "Show all " + names.length + " authors";
     btn._authors = names;
 
-    btn.addEventListener("mouseenter", function () { show(btn); });
-    btn.addEventListener("mouseleave", scheduleHide);
+    // Hover is for mice only: a tap also emulates hover, which would open the
+    // list and then close it again.
+    btn.addEventListener("pointerenter", function (e) {
+      if (e.pointerType === "mouse") show(btn);
+    });
+    btn.addEventListener("pointerleave", function (e) {
+      if (e.pointerType === "mouse") scheduleHide();
+    });
     btn.addEventListener("focus", function () { show(btn); });
     btn.addEventListener("blur", scheduleHide);
     btn.addEventListener("click", function () {
-      if (activeBtn === btn && popover && !popover.hidden) hide();
+      // A tap or click can focus the button before its click event, so without the time
+      // check the click would close what the same tap had just opened.
+      if (activeBtn === btn && popover && !popover.hidden) {
+        if (Date.now() - openedAt > 500) hide();
+      }
       else show(btn);
     });
     return btn;
@@ -199,6 +211,12 @@
       });
     });
   }
+
+  // Touch has no hover to end and no reliable blur, so a tap elsewhere closes it.
+  document.addEventListener("pointerdown", function (e) {
+    if (!popover || popover.hidden || !activeBtn) return;
+    if (!popover.contains(e.target) && !activeBtn.contains(e.target)) hide();
+  });
 
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && popover && !popover.hidden) {

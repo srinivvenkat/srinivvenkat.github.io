@@ -1067,6 +1067,12 @@ svg.cn {
   overflow: hidden;
   touch-action: none;
 }
+/* Zooming needs a wheel, so on a touch screen the background has nothing to pan.
+   Let it scroll the page there: held sideways, the graph fills a phone's screen
+   and would otherwise leave nowhere to swipe. Nodes stay draggable. */
+@media (pointer: coarse) {
+  svg.cn { touch-action: auto; }
+}
 /* While dragging empty space to pan (see setupZoomPan). */
 svg.cn.cn-panning { cursor: grabbing; }
 
@@ -1218,6 +1224,8 @@ svg.cn.cn-panning { cursor: grabbing; }
   display: flex;
   flex-direction: column;
   gap: 4px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .pub-control:first-child { flex: 1 1 260px; }
@@ -1531,8 +1539,11 @@ main:focus {
 }
 
 /* The grid is wider than a phone; it scrolls on its own rather than pushing the
-   page sideways. The region is focusable so the scroll is reachable by keyboard. */
+   page sideways. The region is focusable so the scroll is reachable by keyboard.
+   position: relative keeps the absolutely positioned .sr-only labels in the empty
+   cells inside the scroll area; without it they widen the whole page. */
 .pub-heatmap-scroll {
+  position: relative;
   overflow-x: auto;
   padding-bottom: 4px;
 }
@@ -1779,6 +1790,8 @@ main:focus {
      reading as two stacked headings. */
   .viz-tab { font-size: 1.2rem; padding-bottom: 4px; }
   .viz-tabs { gap: 2px 16px; }
+  /* Long "view all" links wrap on the narrowest phones instead of running off. */
+  .section-heading .view-all { white-space: normal; }
   /* Tighter cells so the full year range needs less sideways scrolling. */
   .pub-heatmap { padding: 14px 12px 12px; }
   .pub-heatmap-cell { width: 26px; height: 26px; }
