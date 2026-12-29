@@ -1531,8 +1531,11 @@ main:focus {
 }
 
 /* The grid is wider than a phone; it scrolls on its own rather than pushing the
-   page sideways. The region is focusable so the scroll is reachable by keyboard. */
+   page sideways. The region is focusable so the scroll is reachable by keyboard.
+   position: relative keeps the absolutely positioned .sr-only labels in the empty
+   cells inside the scroll area; without it they widen the whole page. */
 .pub-heatmap-scroll {
+  position: relative;
   overflow-x: auto;
   padding-bottom: 4px;
 }
